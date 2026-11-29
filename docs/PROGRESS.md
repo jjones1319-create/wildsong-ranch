@@ -2,6 +2,18 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Galeheron, Reefclaw and Petalphant, refitted (v1.27.3, 2026-11-29)
+
+Three more monsters from the Unity rebuild's queue (`unity`'s checkpoint 16), brought to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 and v1.27.2 did for the others.
+
+**Done:**
+- **Galeheron**, its fourth pass: the crest is 18 long, slender plumes with curling tips that stream back from the side; the chest is long, shaggy white plumes; from behind the folded wings make a tall shield; the white smudges at the neck and shoulder are gone.
+- **Reefclaw**, its fourth pass: the crab stands tall and wide, each leg arching out to a high knee and down to a pointed tip; no pale stripes across the legs; the coral claw's branches part with gaps; the eye stalks are orange-red; the barnacles are a little bigger.
+- **Petalphant**, its first fit: big glossy brown eyes, soft brows, pink cheeks and a small smile; big pink petal ears, cupped and softly ruffled, growing out of the head; matte sage skin with a pale-green belly; a curled trunk holding the flower bud, which still blooms; a leafy sprout and tail.
+- Each model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (the grown Paladove and the grown Hearthwing are building).
+
 ## The grown Hearthwing and Nimbusheep, refitted (v1.27.2, 2026-11-29)
 
 Two more monsters from the Unity rebuild's queue (`unity`'s checkpoint 15), brought to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 did for the first 29.
