@@ -2,6 +2,17 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## The grown Hearthwing and Nimbusheep, refitted (v1.27.2, 2026-11-29)
+
+Two more monsters from the Unity rebuild's queue (`unity`'s checkpoint 15), brought to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 did for the first 29.
+
+**Done:**
+- **The grown Hearthwing**, its sixth round: a crest of a few big ridged spines instead of a bushy mane; thick ridged horns that sweep back and curl up, rooted with no gap; a teal snout from the front; wings that spread wider; clean teal shoulders.
+- **Nimbusheep**, its first fit: big wide-open eyes, a small smile and pink cheeks; cream spiral horns grown from the head; small cupped ears lined pink; soft round cloud-puff wool with glossy water drops on its lower edge; the cap's edge is round puffs over the brows.
+- Each model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Galeheron's fourth pass and Petalphant are building).
+
 ## The monsters fitted to their pictures (v1.27.1, 2026-11-28)
 
 The owner, Nov 28: *"Can you also push them to the original wildsong so I can look at them in the 3d gallery."*
