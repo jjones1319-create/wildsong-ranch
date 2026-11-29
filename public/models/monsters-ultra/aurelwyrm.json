@@ -4,17 +4,17 @@
  "plan": "serpent",
  "version": 2,
  "heightUnits": 225,
- "restHeight": 1.4785,
+ "restHeight": 1.479,
  "bounds": {
   "min": [
-   -0.4201,
-   -1.3226,
-   0.2078
+   -0.5455,
+   -1.3778,
+   0.1395
   ],
   "max": [
-   0.4961,
-   1.8812,
-   1.4785
+   0.3214,
+   2.1472,
+   1.4805
   ]
  },
  "bones": {
@@ -152,7 +152,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "Baked face: almond glossy lenses with a heavy gold upper lid, a large warm brown iris with an amber ring, a round pupil and two catchlights, a dark lash line, a soft cream brow, a small kind smile under a cream muzzle. Blinking scales the blink bones: each lens squashes down and sinks, showing the closed lid sculpted under it.",
+  "note": "Fitted to the pictures: the eyes are glossy lenses (lo_eyes) draped into the face, painted from the details sheet's big warm brown eye; the cream muzzle, the gold brow and the dark lid lines are painted into the body atlas, as drawn. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -162,9 +162,9 @@
    "axis": "y",
    "closed": 0.04,
    "closedXYZ": [
-    0.97,
+    0.72,
     0.04,
-    0.12
+    0.2
    ]
   },
   "eyeColor": "#6B2D0F"
@@ -208,18 +208,19 @@
  "review": {
   "centre": [
    0,
-   0.42,
-   0.9
+   0.62,
+   0.86
   ],
-  "size": 3.8,
+  "size": 4.8,
   "head": {
    "target": [
     0,
-    -1.1,
-    1.42
+    -1.08,
+    1.2
    ],
-   "size": 0.7
-  }
+   "size": 0.75
+  },
+  "portraitZoom": 1.2
  },
  "clips": {
   "idle": {
@@ -363,7 +364,7 @@
    "loop": true,
    "hold": false,
    "seconds": 1,
-   "rootSpeed": 0.7121,
+   "rootSpeed": 0.8614,
    "markers": [
     {
      "name": "step",
@@ -385,7 +386,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 1.311,
+   "rootSpeed": 1.5858,
    "markers": [
     {
      "name": "step",
@@ -444,7 +445,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.7587,
+   "rootSpeed": 0.9177,
    "markers": [
     {
      "name": "step",
@@ -466,7 +467,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.6069,
+   "rootSpeed": 0.7342,
    "markers": [
     {
      "name": "step",
@@ -488,7 +489,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 1.6569,
+   "rootSpeed": 2.0042,
    "markers": [
     {
      "name": "step",
@@ -636,7 +637,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.6069,
+   "rootSpeed": 0.7342,
    "markers": [
     {
      "name": "step",
@@ -658,7 +659,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.6069,
+   "rootSpeed": 0.7342,
    "markers": [
     {
      "name": "step",
@@ -723,15 +724,27 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.6806,
+ "restHeightWithProps": 1.7674,
+ "restHeightMesh": 1.4805,
  "normal": {
-  "scale": 1.2
+  "scale": 1
  },
  "body": {
   "sheen": 0
  },
- "litePropsTris": 3400,
- "build": "1861611be6",
+ "litePropsTris": 2600,
+ "liteFinsTris": 4200,
+ "liteWebpQ": {
+  "base": 66,
+  "normal": 68,
+  "orm": 64
+ },
+ "budgetOverride": {
+  "triangles": 330000,
+  "atlasPx": 4096,
+  "downloadBytes": 31457280
+ },
+ "build": "df33c2648f",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -739,11 +752,11 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1990384,
+  "sourceTriangles": 1526290,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_fins": 0,
+   "lo_fins": 7,
    "lo_props": 0
   }
  },
@@ -757,83 +770,83 @@
    "base": {
     "ktx2": "aurelwyrm_base.ktx2",
     "webp": "aurelwyrm_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "aurelwyrm_normal.ktx2",
     "webp": "aurelwyrm_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "aurelwyrm_orm.ktx2",
     "webp": "aurelwyrm_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "sunsoul-aurelwyrm": {
    "base": {
     "ktx2": "aurelwyrm_sunsoul_base.ktx2",
     "webp": "aurelwyrm_sunsoul_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 77531,
+  "triangles": 212101,
   "trianglesByMesh": {
-   "lo_body": 54102,
-   "lo_eyes": 624,
-   "lo_fins": 9600,
-   "lo_props": 13204,
+   "lo_body": 130232,
+   "lo_eyes": 720,
+   "lo_fins": 73856,
+   "lo_props": 7292,
    "__variant_sunsoul-aurelwyrm": 1
   },
-  "vertices": 50240,
+  "vertices": 132079,
   "cards": 0,
   "cardLayers": 0,
   "joints": 52,
   "animations": 32,
-  "animationBytes": 531968,
+  "animationBytes": 532724,
   "download": {
-   "glb": 4672840,
-   "glbKtx2": 4672840,
-   "glbWebp": 3355408,
+   "glb": 9868856,
+   "glbKtx2": 9868856,
+   "glbWebp": 6804352,
    "ktx2": {
-    "body": 2175483,
-    "variants": 633861
+    "body": 4226999,
+    "variants": 2143250
    },
    "webp": {
-    "body": 1194124,
-    "variants": 297806
+    "body": 2420620,
+    "variants": 885142
    },
-   "totalKtx2": 4672840,
-   "totalWebp": 3355408
+   "totalKtx2": 9868856,
+   "totalWebp": 6804352
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 668306,
-     "webp": 339740
+     "px": 4096,
+     "ktx2": 2257739,
+     "webp": 877444
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 900101,
-     "webp": 536286
+     "ktx2": 734191,
+     "webp": 879118
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 607076,
-     "webp": 318098
+     "px": 4096,
+     "ktx2": 1235069,
+     "webp": 664058
     }
    },
    "sunsoul-aurelwyrm": {
     "base": {
-     "px": 2048,
-     "ktx2": 633861,
-     "webp": 297806
+     "px": 4096,
+     "ktx2": 2143250,
+     "webp": 885142
     }
    }
   },
@@ -879,34 +892,34 @@
  },
  "lite": {
   "file": "aurelwyrm.lite.glb",
-  "build": "c7c03b9d11",
-  "bytes": 1495984,
-  "triangles": 11826,
+  "build": "9d021869f0",
+  "bytes": 1496988,
+  "triangles": 11859,
   "trianglesByMesh": {
-   "lo_body": 5576,
-   "lo_eyes": 624,
-   "lo_fins": 2327,
-   "lo_props": 3298,
+   "lo_body": 4544,
+   "lo_eyes": 720,
+   "lo_fins": 4072,
+   "lo_props": 2522,
    "__variant_sunsoul-aurelwyrm": 1
   },
   "simplified": {
    "lo_fins": {
-    "from": 9600,
-    "to": 2327
+    "from": 73856,
+    "to": 4072
    },
    "lo_props": {
-    "from": 13204,
-    "to": 3298
+    "from": 7292,
+    "to": 2522
    },
    "lo_body": {
-    "from": 54102,
-    "to": 5576
+    "from": 130232,
+    "to": 4544
    }
   },
   "joints": 52,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 398128,
+  "textureBytes": 344530,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

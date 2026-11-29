@@ -8,7 +8,7 @@ import { filmMaterial } from '../perf/content.ts'
 import { ART } from '../../data/tuning.ts'
 import { canFly } from './clips.ts'
 import { flyTimes, type FlyTimes } from './flight.ts'
-import { bodySheenOf, cardEdgeFadeOf, glowFor, normalScaleOf, partKind, partVisible, softFinsOf, variantCardsOff, variantEyesDiffer, variantHasOwnOrm, variantOfPart } from './parts.ts'
+import { bodySheenOf, cardAlphaAddsOf, cardEdgeFadeOf, glowFor, normalScaleOf, partKind, partVisible, softFinsOf, variantCardsOff, variantEyesDiffer, variantHasOwnOrm, variantOfPart } from './parts.ts'
 
 
 /**
@@ -239,6 +239,7 @@ export function makeUltraModel(asset: UltraAsset, variant: string | null, height
   const eyeGlow = variantOrm ? glowFor(asset.meta, null, ART.ultra.film.glow.maxStrength) : glow
   const softFins = softFinsOf(asset.meta)
   const cardEdgeFade = cardEdgeFadeOf(asset.meta)
+  const cardAlphaAdds = cardAlphaAddsOf(asset.meta)
   const normalScale = normalScaleOf(asset.meta)
   const bodySheen = bodySheenOf(asset.meta)
   const materials: Material[] = []
@@ -254,7 +255,7 @@ export function makeUltraModel(asset: UltraAsset, variant: string | null, height
       // a variant's colour atlas on every part; on the eyes only when its eyes differ (Bonfire Cinderlynx's #FFF0A8)
       const base = variantBase && (kind !== 'eye' || variantEyes) ? variantBase : mat.map
       const orm = variantOrm && kind !== 'eye' ? variantOrm : (mat.roughnessMap ?? mat.aoMap ?? null)
-      const made = filmMaterial(kind, { base, normal: mat.normalMap ?? null, orm }, { glow: kind === 'eye' ? eyeGlow : glow, cardEdgeFade, normalScale, bodySheen })
+      const made = filmMaterial(kind, { base, normal: mat.normalMap ?? null, orm }, { glow: kind === 'eye' ? eyeGlow : glow, cardEdgeFade, normalScale, bodySheen, cardAlphaAdds })
       m.material = made
       materials.push(made)
       // a variant's cards and tufts take their colour from the second vertex-colour set (the model's notes)

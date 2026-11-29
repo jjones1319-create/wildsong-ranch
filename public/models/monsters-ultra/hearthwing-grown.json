@@ -4,17 +4,17 @@
  "plan": "quadruped",
  "version": 2,
  "heightUnits": 300,
- "restHeight": 1.9759,
+ "restHeight": 1.9509,
  "bounds": {
   "min": [
-   -0.5351,
-   -1.487,
-   0.005
+   -0.5571,
+   -1.1916,
+   0.0015
   ],
   "max": [
-   0.532,
-   1.5893,
-   1.9759
+   0.5571,
+   2.6093,
+   1.9509
   ]
  },
  "bones": {
@@ -73,7 +73,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy lenses (lo_eyes) with the gold iris, the big pupil, the catchlights and the upper lash line baked into the body atlas; the brows, blush, nostrils and the smile along the muzzle are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head, showing the closed lid sculpted and painted on the skin under it. The jaw opens the lower jaw's skin. The chest's grate, the spade and the wings' ember edges are in the glow map (ORM alpha); the fire breath is a runtime effect from socket_mouth.",
+  "note": "Fitted to the adult pictures: the eyes are glossy lenses (lo_eyes) draped into the face, painted from the turnaround's drawn keen golden eyes; the heavy brows, the nostrils and the closed, assured smile are painted into the body atlas from the turnaround, as drawn. The horns, the crest and the ruff's blades and the claws are props (lo_props). No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it. The chest's grate, the spade and the wings' ember edges are in the glow map (ORM alpha); the fire breath is a runtime effect from socket_mouth.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -117,17 +117,17 @@
  "review": {
   "centre": [
    0,
-   0.24,
-   0.95
+   0.45,
+   1.05
   ],
-  "size": 3.5,
+  "size": 4.4,
   "head": {
    "target": [
     0,
-    -1.22,
-    1.68
+    -0.95,
+    1.85
    ],
-   "size": 0.92
+   "size": 0.95
   }
  },
  "clips": {
@@ -272,7 +272,7 @@
    "loop": true,
    "hold": false,
    "seconds": 1,
-   "rootSpeed": 0.4667,
+   "rootSpeed": 0.5,
    "markers": [
     {
      "name": "step",
@@ -302,7 +302,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 1.4933,
+   "rootSpeed": 1.6,
    "markers": [
     {
      "name": "step",
@@ -369,7 +369,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.4667,
+   "rootSpeed": 0.5,
    "markers": [
     {
      "name": "step",
@@ -399,7 +399,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.3792,
+   "rootSpeed": 0.4063,
    "markers": [
     {
      "name": "step",
@@ -429,7 +429,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 2.1,
+   "rootSpeed": 2.25,
    "markers": [
     {
      "name": "step",
@@ -661,7 +661,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.4688,
+   "rootSpeed": 0.5022,
    "markers": [
     {
      "name": "step",
@@ -683,7 +683,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.4688,
+   "rootSpeed": 0.5022,
    "markers": [
     {
      "name": "step",
@@ -748,16 +748,24 @@
    "faces": []
   }
  },
- "restHeightWithProps": 2.0933,
+ "restHeightWithProps": 2.2232,
  "normal": {
-  "scale": 1.1
+  "scale": 1.35
+ },
+ "body": {
+  "sheen": 0
  },
  "litePropsTris": 5000,
  "glow": {
   "strength": 2.2,
   "tint": "#FF9A40"
  },
- "build": "f992df9f5c",
+ "budgetOverride": {
+  "triangles": 320000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "14ff04609f",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -765,9 +773,9 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1737179,
+  "sourceTriangles": 2815196,
   "uvOverlapTexels": {
-   "lo_body": 3,
+   "lo_body": 0,
    "lo_eyes": 0,
    "lo_fins": 0,
    "lo_props": 0
@@ -783,68 +791,68 @@
    "base": {
     "ktx2": "hearthwing-grown_base.ktx2",
     "webp": "hearthwing-grown_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "hearthwing-grown_normal.ktx2",
     "webp": "hearthwing-grown_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "hearthwing-grown_orm.ktx2",
     "webp": "hearthwing-grown_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 79924,
+  "triangles": 192400,
   "trianglesByMesh": {
-   "lo_body": 69989,
-   "lo_eyes": 624,
-   "lo_fins": 3548,
-   "lo_props": 5763
+   "lo_body": 170000,
+   "lo_eyes": 720,
+   "lo_fins": 1692,
+   "lo_props": 19988
   },
-  "vertices": 50877,
+  "vertices": 113200,
   "cards": 0,
   "cardLayers": 0,
   "joints": 45,
   "animations": 36,
-  "animationBytes": 315572,
+  "animationBytes": 312288,
   "download": {
-   "glb": 4143528,
-   "glbKtx2": 4143528,
-   "glbWebp": 3115924,
+   "glb": 7805216,
+   "glbKtx2": 7805216,
+   "glbWebp": 6742564,
    "ktx2": {
-    "body": 2519248,
+    "body": 5191636,
     "variants": 0
    },
    "webp": {
-    "body": 1491656,
+    "body": 4128996,
     "variants": 0
    },
-   "totalKtx2": 4143528,
-   "totalWebp": 3115924
+   "totalKtx2": 7805216,
+   "totalWebp": 6742564
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 707363,
-     "webp": 330020
+     "px": 4096,
+     "ktx2": 2282772,
+     "webp": 1008308
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1082685,
-     "webp": 757472
+     "ktx2": 1019740,
+     "webp": 2157268
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 729200,
-     "webp": 404164
+     "px": 4096,
+     "ktx2": 1889124,
+     "webp": 963420
     }
    }
   },
@@ -886,33 +894,33 @@
  },
  "lite": {
   "file": "hearthwing-grown.lite.glb",
-  "build": "a895fd0468",
-  "bytes": 1198476,
-  "triangles": 11828,
+  "build": "b6c11989c2",
+  "bytes": 1260740,
+  "triangles": 11818,
   "trianglesByMesh": {
-   "lo_body": 5496,
-   "lo_eyes": 624,
-   "lo_fins": 859,
-   "lo_props": 4849
+   "lo_body": 5838,
+   "lo_eyes": 720,
+   "lo_fins": 410,
+   "lo_props": 4850
   },
   "simplified": {
    "lo_fins": {
-    "from": 3548,
-    "to": 859
+    "from": 1692,
+    "to": 410
    },
    "lo_props": {
-    "from": 5763,
-    "to": 4849
+    "from": 19988,
+    "to": 4850
    },
    "lo_body": {
-    "from": 69989,
-    "to": 5496
+    "from": 170000,
+    "to": 5838
    }
   },
   "joints": 45,
   "animations": 36,
   "atlasPx": 1024,
-  "textureBytes": 395546,
+  "textureBytes": 457262,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

@@ -4,17 +4,17 @@
  "plan": "serpent",
  "version": 2,
  "heightUnits": 150,
- "restHeight": 0.7512,
+ "restHeight": 0.7705,
  "bounds": {
   "min": [
-   -0.4805,
-   -0.9443,
-   0.0032
+   -0.5221,
+   -0.4862,
+   -0.0027
   ],
   "max": [
-   0.5269,
-   1.1071,
-   0.7512
+   0.5312,
+   1.4288,
+   0.7705
   ]
  },
  "bones": {
@@ -69,7 +69,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "Baked face: big glossy lenses with a deep green iris, a large pupil and two catchlights, dark lashes on the upper lid flicking out at the outer corner, a small smile with two white fangs (props) at its front. Blinking scales the blink bones: each lens squashes down and sinks, showing the closed lid sculpted under it.",
+  "note": "Fitted to the pictures: the eyes are glossy lenses (lo_eyes) draped into the face, painted from the details sheet's big green eye; the cream lips and chin, the jade brow's dark chevron and the dark lash lines are painted into the body atlas, as drawn; two white fangs (props) at the smile's front. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -79,9 +79,9 @@
    "axis": "y",
    "closed": 0.04,
    "closedXYZ": [
-    0.97,
+    0.72,
     0.04,
-    0.12
+    0.2
    ]
   },
   "eyeColor": "#1B3A2B"
@@ -124,19 +124,20 @@
  },
  "review": {
   "centre": [
-   0.05,
-   0.06,
+   0,
+   0.47,
    0.42
   ],
-  "size": 2.4,
+  "size": 2.7,
   "head": {
    "target": [
     0,
-    -0.76,
+    -0.27,
     0.68
    ],
-   "size": 0.82
-  }
+   "size": 0.8
+  },
+  "portraitZoom": 1.2
  },
  "clips": {
   "idle": {
@@ -280,7 +281,7 @@
    "loop": true,
    "hold": false,
    "seconds": 1,
-   "rootSpeed": 0.5258,
+   "rootSpeed": 0.5259,
    "markers": [
     {
      "name": "step",
@@ -302,7 +303,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 0.968,
+   "rootSpeed": 0.9681,
    "markers": [
     {
      "name": "step",
@@ -361,7 +362,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.5602,
+   "rootSpeed": 0.5603,
    "markers": [
     {
      "name": "step",
@@ -383,7 +384,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.4481,
+   "rootSpeed": 0.4482,
    "markers": [
     {
      "name": "step",
@@ -405,7 +406,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 1.2234,
+   "rootSpeed": 1.2236,
    "markers": [
     {
      "name": "step",
@@ -553,7 +554,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.4481,
+   "rootSpeed": 0.4482,
    "markers": [
     {
      "name": "step",
@@ -575,7 +576,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.4481,
+   "rootSpeed": 0.4482,
    "markers": [
     {
      "name": "step",
@@ -640,7 +641,7 @@
    "faces": []
   }
  },
- "restHeightWithProps": 0.9916,
+ "restHeightWithProps": 0.983,
  "normal": {
   "scale": 1.1
  },
@@ -648,7 +649,17 @@
   "sheen": 0
  },
  "litePropsTris": 6000,
- "build": "2dc9bab123",
+ "liteWebpQ": {
+  "base": 66,
+  "normal": 68,
+  "orm": 64
+ },
+ "budgetOverride": {
+  "triangles": 260000,
+  "atlasPx": 4096,
+  "downloadBytes": 31457280
+ },
+ "build": "0eafbc70d8",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -656,7 +667,7 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1659092,
+  "sourceTriangles": 1720756,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
@@ -673,82 +684,82 @@
    "base": {
     "ktx2": "coilfang_base.ktx2",
     "webp": "coilfang_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "coilfang_normal.ktx2",
     "webp": "coilfang_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "coilfang_orm.ktx2",
     "webp": "coilfang_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "imperial-coilfang": {
    "base": {
     "ktx2": "coilfang_imperial_base.ktx2",
     "webp": "coilfang_imperial_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 68687,
+  "triangles": 165655,
   "trianglesByMesh": {
-   "lo_body": 52222,
-   "lo_eyes": 624,
-   "lo_props": 15840,
+   "lo_body": 120194,
+   "lo_eyes": 720,
+   "lo_props": 44740,
    "__variant_imperial-coilfang": 1
   },
-  "vertices": 44410,
+  "vertices": 97424,
   "cards": 0,
   "cardLayers": 0,
   "joints": 31,
   "animations": 32,
-  "animationBytes": 277988,
+  "animationBytes": 281260,
   "download": {
-   "glb": 4257108,
-   "glbKtx2": 4257108,
-   "glbWebp": 2977520,
+   "glb": 9283888,
+   "glbKtx2": 9283888,
+   "glbWebp": 6488184,
    "ktx2": {
-    "body": 2215474,
-    "variants": 677523
+    "body": 4735588,
+    "variants": 2104645
    },
    "webp": {
-    "body": 1261354,
-    "variants": 352058
+    "body": 3285444,
+    "variants": 759102
    },
-   "totalKtx2": 4257108,
-   "totalWebp": 2977520
+   "totalKtx2": 9283888,
+   "totalWebp": 6488184
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 724232,
-     "webp": 355690
+     "px": 4096,
+     "ktx2": 2247435,
+     "webp": 896180
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 932619,
-     "webp": 614724
+     "ktx2": 945671,
+     "webp": 1636938
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 558623,
-     "webp": 290940
+     "px": 4096,
+     "ktx2": 1542482,
+     "webp": 752326
     }
    },
    "imperial-coilfang": {
     "base": {
-     "px": 2048,
-     "ktx2": 677523,
-     "webp": 352058
+     "px": 4096,
+     "ktx2": 2104645,
+     "webp": 759102
     }
    }
   },
@@ -786,29 +797,29 @@
  },
  "lite": {
   "file": "coilfang.lite.glb",
-  "build": "c2b6d0600e",
-  "bytes": 1153512,
-  "triangles": 11833,
+  "build": "3d3aa6f251",
+  "bytes": 1076020,
+  "triangles": 11835,
   "trianglesByMesh": {
-   "lo_body": 5388,
-   "lo_eyes": 624,
+   "lo_body": 5294,
+   "lo_eyes": 720,
    "lo_props": 5820,
    "__variant_imperial-coilfang": 1
   },
   "simplified": {
    "lo_props": {
-    "from": 15840,
+    "from": 44740,
     "to": 5820
    },
    "lo_body": {
-    "from": 52222,
-    "to": 5388
+    "from": 120194,
+    "to": 5294
    }
   },
   "joints": 31,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 420202,
+  "textureBytes": 352218,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

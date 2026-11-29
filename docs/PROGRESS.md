@@ -2,6 +2,23 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## The monsters fitted to their pictures (v1.27.1, 2026-11-28)
+
+The owner, Nov 28: *"Can you also push them to the original wildsong so I can look at them in the 3d gallery."*
+
+The Unity rebuild (branch `unity`) has been refitting every monster's 3D model to its ChatGPT pictures since Nov 21 (the rebuild queue; `tools/blender/monsters/fit/`). This release brings those models to the web game, so they show in Lab › 3D Gallery, in Battle 3D and in the ranch's live portraits.
+
+**Done:**
+- **29 refitted looks:** Puddlepup, Tumblefox, Cinderlynx, Pluckrex, the grown Pluckrex, Hearthwing, the grown Hearthwing, Paladove, the grown Paladove, Galeheron, Rammerjack, Starhowl, Stripeneck, Zipwisp, Ashwraith, Gloomgrin, Grumblestone, Cobblemaw, Quillion, Mirrorkin, Moatshell, Reefclaw, Scrollopus, Coilfang, Aurelwyrm, Gearhoot, Velvesper, Frostlance and Plumdrake. Taken from `unity`'s checkpoint 6d1abf2.
+- **The runtime piece they need** (opt-in, so other looks are unchanged):
+  - the sidecar's `cards.alphaAdds`: feather cards add to the canvas alpha, so no light outline shows round them;
+  - the fitted looks' own `budgetOverride` in the budget test, up to a flagship ceiling of 400k triangles and 32 MB.
+- Every model is fetched by its new build tag, so a phone that cached the old model gets the new one.
+
+**Not in this release:** the Adventure monsters, Oathplate, the kept `-v1` models and the 3D world. Those stay on `unity`.
+
+**Next:** the rebuild queue goes on (Nimbusheep, the grown Hearthwing's sixth round, then the rest). Refitted looks come to the web again at later checkpoints.
+
 ## The 3D world, W0: groundwork (2026-11-18) · no app change
 
 The owner, Nov 18: *"We are going to make this into a 3d game completely. The first thing to do is to go to the city, you will actually be able to walk through and go to stores with your monsters. I want to use the city that is already built in the gloomvault open world."*

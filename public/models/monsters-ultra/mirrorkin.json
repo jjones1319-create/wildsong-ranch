@@ -4,17 +4,17 @@
  "plan": "floater",
  "version": 2,
  "heightUnits": 180,
- "restHeight": 1.0574,
+ "restHeight": 1.0241,
  "bounds": {
   "min": [
-   -0.4965,
-   -0.2068,
-   0.0574
+   -0.3041,
+   -0.1884,
+   0.0099
   ],
   "max": [
-   0.4965,
-   0.055,
-   1.0574
+   0.3039,
+   0.041,
+   1.1771
   ]
  },
  "bones": {
@@ -70,12 +70,11 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
-  "lo_fins": "fin",
   "lo_props": "prop"
  },
  "face": {
   "mode": "baked",
-  "note": "The face is drawn in the glass: the eyes are shallow glossy lenses (lo_eyes) laid flush on the convex glass, with the dark violet iris, the pupil and two catchlights; the lavender lids, the flick lashes, the brows, the small nose, the calm closed smile and the blush are baked into the body atlas. One expression is painted (no face sheet, no morphs): the clips' `faces` are hints only, and the mouth never opens. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its painted lash line and sinks under the glass. socket_core sits on the glass's middle (the pulse strike's reflected beam). Obsidian's face glows pale in the black glass (its own glow mask).",
+  "note": "Fitted to the pictures: the face is the front view's own, drawn softly on the glass (the lavender lids, the lashes, the brows, the small nose, the closed smile, the blush), baked into the body atlas; the eyes are glossy lenses (lo_eyes) draped on the glass's dome, painted from the drawn eyes. One expression is painted (no face sheet, no morphs): the clips' `faces` are hints only, and the mouth never opens. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it. socket_core sits on the glass's middle (the pulse strike's reflected beam). Obsidian's face glows pale in the black glass (its own glow mask).",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -83,11 +82,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.04,
+   "closed": 0.05,
    "closedXYZ": [
-    0.78,
-    0.04,
-    0.2
+    0.82,
+    0.05,
+    0.25
    ]
   },
   "eyeColor": "#2B2B33"
@@ -105,7 +104,7 @@
    },
    "orm": true,
    "glow": {
-    "strength": 1.4,
+    "strength": 1.2,
     "tint": null,
     "twinkle": 0
    },
@@ -146,11 +145,12 @@
   "head": {
    "target": [
     0,
-    -0.06,
-    0.8
+    -0.1,
+    0.78
    ],
    "size": 0.62
-  }
+  },
+  "portraitZoom": 1.25
  },
  "clips": {
   "idle": {
@@ -654,20 +654,21 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.2111,
+ "restHeightWithProps": 1.1771,
+ "restHeightMesh": 1.1771,
  "normal": {
-  "scale": 1
+  "scale": 0.9
  },
  "body": {
   "sheen": 0
  },
  "litePropsTris": 5200,
- "glow": {
-  "strength": 0.5,
-  "tint": null,
-  "twinkle": 0
+ "budgetOverride": {
+  "triangles": 360000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
  },
- "build": "42704e9401",
+ "build": "801987721e",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -675,11 +676,10 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 734964,
+  "sourceTriangles": 1684672,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_fins": 0,
    "lo_props": 0
   }
  },
@@ -693,93 +693,92 @@
    "base": {
     "ktx2": "mirrorkin_base.ktx2",
     "webp": "mirrorkin_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "mirrorkin_normal.ktx2",
     "webp": "mirrorkin_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "mirrorkin_orm.ktx2",
     "webp": "mirrorkin_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "obsidian-mirrorkin": {
    "base": {
     "ktx2": "mirrorkin_obsidian_base.ktx2",
     "webp": "mirrorkin_obsidian_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "orm": {
     "ktx2": "mirrorkin_obsidian_orm.ktx2",
     "webp": "mirrorkin_obsidian_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 71325,
+  "triangles": 163362,
   "trianglesByMesh": {
-   "lo_body": 38000,
-   "lo_eyes": 1080,
-   "lo_fins": 600,
-   "lo_props": 31644,
+   "lo_body": 109995,
+   "lo_eyes": 720,
+   "lo_props": 52646,
    "__variant_obsidian-mirrorkin": 1
   },
-  "vertices": 42633,
+  "vertices": 93828,
   "cards": 0,
   "cardLayers": 0,
   "joints": 19,
   "animations": 32,
-  "animationBytes": 161852,
+  "animationBytes": 168060,
   "download": {
-   "glb": 3717200,
-   "glbKtx2": 3717200,
-   "glbWebp": 2497304,
+   "glb": 11116116,
+   "glbKtx2": 11116116,
+   "glbWebp": 6402720,
    "ktx2": {
-    "body": 1679185,
-    "variants": 928237
+    "body": 5082990,
+    "variants": 4031602
    },
    "webp": {
-    "body": 940168,
-    "variants": 447380
+    "body": 2791932,
+    "variants": 1609290
    },
-   "totalKtx2": 3717200,
-   "totalWebp": 2497304
+   "totalKtx2": 11116116,
+   "totalWebp": 6402720
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 540692,
-     "webp": 288014
+     "px": 4096,
+     "ktx2": 2826242,
+     "webp": 1103774
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 658423,
-     "webp": 389882
+     "ktx2": 801751,
+     "webp": 1011892
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 480070,
-     "webp": 262272
+     "px": 4096,
+     "ktx2": 1454997,
+     "webp": 676266
     }
    },
    "obsidian-mirrorkin": {
     "base": {
-     "px": 2048,
-     "ktx2": 471506,
-     "webp": 214280
+     "px": 4096,
+     "ktx2": 2521835,
+     "webp": 857726
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 456731,
-     "webp": 233100
+     "px": 4096,
+     "ktx2": 1509767,
+     "webp": 751564
     }
    }
   },
@@ -793,14 +792,6 @@
     "TANGENT"
    ],
    "lo_eyes": [
-    "JOINTS_0",
-    "WEIGHTS_0",
-    "POSITION",
-    "NORMAL",
-    "TEXCOORD_0",
-    "TANGENT"
-   ],
-   "lo_fins": [
     "JOINTS_0",
     "WEIGHTS_0",
     "POSITION",
@@ -825,34 +816,29 @@
  },
  "lite": {
   "file": "mirrorkin.lite.glb",
-  "build": "708e2ef9b7",
-  "bytes": 893564,
-  "triangles": 11841,
+  "build": "be795b6317",
+  "bytes": 1126560,
+  "triangles": 11811,
   "trianglesByMesh": {
-   "lo_body": 5128,
-   "lo_eyes": 1080,
-   "lo_fins": 592,
-   "lo_props": 5040,
+   "lo_body": 6046,
+   "lo_eyes": 720,
+   "lo_props": 5044,
    "__variant_obsidian-mirrorkin": 1
   },
   "simplified": {
-   "lo_fins": {
-    "from": 600,
-    "to": 592
-   },
    "lo_props": {
-    "from": 31644,
-    "to": 5040
+    "from": 52646,
+    "to": 5044
    },
    "lo_body": {
-    "from": 38000,
-    "to": 5128
+    "from": 109995,
+    "to": 6046
    }
   },
   "joints": 19,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 408940,
+  "textureBytes": 596720,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

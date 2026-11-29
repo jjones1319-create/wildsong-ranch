@@ -4,17 +4,17 @@
  "plan": "quadruped",
  "version": 2,
  "heightUnits": 150,
- "restHeight": 0.9858,
+ "restHeight": 0.986,
  "bounds": {
   "min": [
-   -0.279,
-   -0.6258,
-   -0.018
+   -0.4859,
+   -0.5671,
+   -0.0016
   ],
   "max": [
-   0.279,
-   0.8239,
-   0.9858
+   0.4538,
+   0.7539,
+   1.071
   ]
  },
  "bones": {
@@ -63,12 +63,11 @@
   "lo_body": "body",
   "lo_eyes": "eye",
   "lo_fins": "fin",
-  "lo_cards": "card",
-  "lo_tuft": "lock"
+  "lo_cards": "card"
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy lenses (lo_eyes) with the iris, pupil, catchlights and the upper lash line baked into the body atlas; the brows, blush, nose and the smile are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head, showing the closed lid (sculpted and painted on the body under the lens).",
+  "note": "Fitted to the pictures: the eyes are glossy lenses (lo_eyes) painted from the neutral face's drawn eye; the brows, blush, nose and smile are painted into the body atlas from the turnaround, as drawn. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -124,17 +123,17 @@
  "review": {
   "centre": [
    0,
-   0.07,
+   0.1,
    0.5
   ],
-  "size": 1.85,
+  "size": 1.9,
   "head": {
    "target": [
     0,
-    -0.42,
-    0.76
+    -0.38,
+    0.79
    ],
-   "size": 0.98
+   "size": 0.9
   }
  },
  "clips": {
@@ -679,24 +678,39 @@
    "faces": []
   }
  },
- "restHeightWithProps": 0.9858,
- "build": "c05f2cbf62",
+ "restHeightWithProps": 1.071,
+ "restHeightMesh": 1.071,
+ "cards": {
+  "edgeFade": [
+   0.35,
+   0.75
+  ]
+ },
+ "normal": {
+  "scale": 1
+ },
+ "body": {
+  "sheen": 0.75
+ },
+ "budgetOverride": {
+  "triangles": 160000,
+  "atlasPx": 4096,
+  "downloadBytes": 29360128
+ },
+ "build": "a088193e27",
  "buildStats": {
   "cards": {
-   "total": 2199,
+   "total": 5887,
    "layers": [
-    1912,
-    287
+    5175,
+    712
    ]
   },
-  "tuftLocks": 5,
-  "lyingLocks": {
-   "head": 10399,
-   "body": 19011
-  },
-  "sourceTriangles": 3921290,
+  "tuftLocks": 0,
+  "lyingLocks": {},
+  "sourceTriangles": 1085844,
   "uvOverlapTexels": {
-   "lo_body": 0,
+   "lo_body": 1,
    "lo_eyes": 0,
    "lo_fins": 0
   }
@@ -711,84 +725,83 @@
    "base": {
     "ktx2": "puddlepup_base.ktx2",
     "webp": "puddlepup_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "puddlepup_normal.ktx2",
     "webp": "puddlepup_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "puddlepup_orm.ktx2",
     "webp": "puddlepup_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "songheart-puddlepup": {
    "base": {
     "ktx2": "puddlepup_songheart_base.ktx2",
     "webp": "puddlepup_songheart_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 61099,
+  "triangles": 138781,
   "trianglesByMesh": {
-   "lo_body": 46000,
-   "lo_cards": 8796,
-   "lo_eyes": 624,
-   "lo_fins": 5568,
-   "lo_tuft": 110,
+   "lo_body": 90000,
+   "lo_cards": 23548,
+   "lo_eyes": 720,
+   "lo_fins": 24512,
    "__variant_songheart-puddlepup": 1
   },
-  "vertices": 44314,
-  "cards": 2199,
+  "vertices": 102824,
+  "cards": 5887,
   "cardLayers": 2,
   "joints": 28,
   "animations": 32,
-  "animationBytes": 184492,
+  "animationBytes": 185284,
   "download": {
-   "glb": 4955660,
-   "glbKtx2": 4955660,
-   "glbWebp": 4489548,
+   "glb": 10860384,
+   "glbKtx2": 10860384,
+   "glbWebp": 6332700,
    "ktx2": {
-    "body": 2799167,
-    "variants": 847609
+    "body": 5435654,
+    "variants": 2925962
    },
    "webp": {
-    "body": 2482514,
-    "variants": 698170
+    "body": 2797022,
+    "variants": 1036940
    },
-   "totalKtx2": 4955660,
-   "totalWebp": 4489548
+   "totalKtx2": 10860384,
+   "totalWebp": 6332700
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 831124,
-     "webp": 673786
+     "px": 4096,
+     "ktx2": 2843725,
+     "webp": 994302
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1079060,
-     "webp": 943792
+     "ktx2": 924068,
+     "webp": 1205804
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 888983,
-     "webp": 864936
+     "px": 4096,
+     "ktx2": 1667861,
+     "webp": 596916
     }
    },
    "songheart-puddlepup": {
     "base": {
-     "px": 2048,
-     "ktx2": 847609,
-     "webp": 698170
+     "px": 4096,
+     "ktx2": 2925962,
+     "webp": 1036940
     }
    }
   },
@@ -827,16 +840,6 @@
     "TEXCOORD_0",
     "TANGENT"
    ],
-   "lo_tuft": [
-    "JOINTS_0",
-    "WEIGHTS_0",
-    "COLOR_0",
-    "COLOR_1",
-    "POSITION",
-    "NORMAL",
-    "TEXCOORD_0",
-    "TANGENT"
-   ],
    "__variant_songheart-puddlepup": [
     "POSITION",
     "TEXCOORD_0"
@@ -846,29 +849,29 @@
  },
  "lite": {
   "file": "puddlepup.lite.glb",
-  "build": "7a2e7fc725",
-  "bytes": 1072728,
-  "triangles": 11699,
+  "build": "45e39052d2",
+  "bytes": 987296,
+  "triangles": 11838,
   "trianglesByMesh": {
-   "lo_body": 9724,
-   "lo_eyes": 624,
-   "lo_fins": 1350,
+   "lo_body": 5174,
+   "lo_eyes": 720,
+   "lo_fins": 5943,
    "__variant_songheart-puddlepup": 1
   },
   "simplified": {
    "lo_fins": {
-    "from": 5568,
-    "to": 1350
+    "from": 24512,
+    "to": 5943
    },
    "lo_body": {
-    "from": 46000,
-    "to": 9724
+    "from": 90000,
+    "to": 5174
    }
   },
   "joints": 28,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 544168,
+  "textureBytes": 440644,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

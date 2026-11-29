@@ -1,7 +1,7 @@
 import {
   BackSide, Color, DoubleSide, Float32BufferAttribute, FrontSide, ShaderChunk, SphereGeometry, Group, HemisphereLight, DirectionalLight, InstancedMesh, Mesh, MeshBasicMaterial, MeshPhysicalMaterial,
   NoColorSpace, Object3D, PlaneGeometry, Scene, ShadowMaterial, SRGBColorSpace, Texture, TextureLoader, Vector2, Vector3, AdditiveBlending,
-  CanvasTexture, Matrix4, Quaternion,
+  CanvasTexture, Matrix4, Quaternion, CustomBlending, AddEquation, OneFactor, ZeroFactor,
 } from 'three'
 import type { Camera, WebGLRenderer } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -159,6 +159,8 @@ export interface FilmOptions {
   normalScale?: number | null
   /** A look's own sheen on its body (its sidecar's body.sheen; 0 for stone), instead of film.furSheen. */
   bodySheen?: number | null
+  /** (Nov 28, Galeheron; opt-in) its cards' colour replaces, their alpha only adds (the sidecar's cards.alphaAdds): absent, as before. */
+  cardAlphaAdds?: boolean
 }
 
 /** The glow's twinkle: the shared clock (seconds) and amplitude (0 with Reduce motion); setFilmClock each frame. */
@@ -250,6 +252,19 @@ export function filmMaterial(kind: Kind, tex: FilmTex, opts: FilmOptions = {}): 
     edge = opts.cardEdgeFade ?? f.cardEdgeFade
     m.userData.edgeFade = [edge[0], edge[1]]
     m.userData.coverageRamp = [f.cardCoverage[0], f.cardCoverage[1]]
+    if (opts.cardAlphaAdds) {
+      // (Nov 28, Galeheron; opt-in) the colour replaces, the alpha only adds (portraitStage.ts coverage's blend): a card's
+      // partial coverage otherwise lowered the canvas's alpha at every edge, and the page behind showed through it as a
+      // light outline round each feather card
+      m.blending = CustomBlending
+      m.blendEquation = AddEquation
+      m.blendSrc = OneFactor
+      m.blendDst = ZeroFactor
+      m.blendEquationAlpha = AddEquation
+      m.blendSrcAlpha = OneFactor
+      m.blendDstAlpha = OneFactor
+      m.userData.alphaAdds = true
+    }
   }
   // cards and the tuft take their colour from the vertex colours over a shared grey-white strip tile: their sheen gets
   // the vertex colour too (the tile alone laid a white veil over green or dark fur), half desaturated

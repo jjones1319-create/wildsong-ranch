@@ -4,17 +4,17 @@
  "plan": "quadruped",
  "version": 2,
  "heightUnits": 225,
- "restHeight": 1.4759,
+ "restHeight": 1.479,
  "bounds": {
   "min": [
-   -0.6703,
-   -1.2635,
-   -0.0081
+   -0.5711,
+   -1.0209,
+   -0.0004
   ],
   "max": [
-   0.6555,
-   0.9413,
-   1.4759
+   0.5685,
+   0.9374,
+   1.4689
   ]
  },
  "bones": {
@@ -67,7 +67,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy lenses (lo_eyes) with the amber iris, the big pupil, the white, two catchlights and the heavy upper lid's line baked into the body atlas; the stone brows, the nose, the wide smile and the tusks (lo_props, rigid on prop.tusks) are sculpted. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head, showing the closed lid sculpted and painted under it.",
+  "note": "Fitted to the pictures: the amber eyes are glossy lenses (lo_eyes) draped into the face, painted from the turnaround's drawn eyes (the iris, the pupil, the catchlights, the dark lid line); the heavy stone brows, the big dark nose and the wide closed smile are the pictures' paint on the fitted face; the tusks (lo_props, rigid on prop.tusks) are clean pieces. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -126,18 +126,19 @@
  "review": {
   "centre": [
    0,
-   -0.12,
-   0.76
+   -0.05,
+   0.75
   ],
   "size": 2.75,
   "head": {
    "target": [
     0,
-    -0.844,
-    1.156
+    -0.75,
+    1.1
    ],
-   "size": 1.3
-  }
+   "size": 1.1
+  },
+  "portraitZoom": 1.25
  },
  "clips": {
   "idle": {
@@ -681,26 +682,32 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.4759,
+ "restHeightWithProps": 1.4689,
+ "restHeightMesh": 1.4689,
  "normal": {
   "scale": 1.1
  },
  "body": {
   "sheen": 0
  },
- "build": "af224ca52d",
+ "litePropsTris": 2400,
+ "budgetOverride": {
+  "triangles": 260000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432,
+  "cards": 8000
+ },
+ "build": "87830fed2a",
  "buildStats": {
   "cards": {
-   "total": 3638,
+   "total": 1543,
    "layers": [
-    3638
+    1543
    ]
   },
   "tuftLocks": 0,
-  "lyingLocks": {
-   "body": 37079
-  },
-  "sourceTriangles": 4319956,
+  "lyingLocks": {},
+  "sourceTriangles": 2739504,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
@@ -717,98 +724,98 @@
    "base": {
     "ktx2": "cobblemaw_base.ktx2",
     "webp": "cobblemaw_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "cobblemaw_normal.ktx2",
     "webp": "cobblemaw_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "cobblemaw_orm.ktx2",
     "webp": "cobblemaw_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "granite-cobblemaw": {
    "base": {
     "ktx2": "cobblemaw_granite_base.ktx2",
     "webp": "cobblemaw_granite_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "orm": {
     "ktx2": "cobblemaw_granite_orm.ktx2",
     "webp": "cobblemaw_granite_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 80127,
+  "triangles": 159045,
   "trianglesByMesh": {
-   "lo_body": 63998,
-   "lo_cards": 14552,
-   "lo_eyes": 624,
-   "lo_props": 952,
+   "lo_body": 150000,
+   "lo_cards": 6172,
+   "lo_eyes": 720,
+   "lo_props": 2152,
    "__variant_granite-cobblemaw": 1
   },
-  "vertices": 63091,
-  "cards": 3638,
+  "vertices": 92947,
+  "cards": 1543,
   "cardLayers": 1,
   "joints": 28,
   "animations": 32,
-  "animationBytes": 167352,
+  "animationBytes": 162396,
   "download": {
-   "glb": 5909424,
-   "glbKtx2": 5909424,
-   "glbWebp": 5000252,
+   "glb": 11001724,
+   "glbKtx2": 11001724,
+   "glbWebp": 7168864,
    "ktx2": {
-    "body": 2608698,
-    "variants": 1570166
+    "body": 4799059,
+    "variants": 3945166
    },
    "webp": {
-    "body": 1941118,
-    "variants": 1328594
+    "body": 3181624,
+    "variants": 1729780
    },
-   "totalKtx2": 5909424,
-   "totalWebp": 5000252
+   "totalKtx2": 11001724,
+   "totalWebp": 7168864
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 754428,
-     "webp": 455152
+     "px": 4096,
+     "ktx2": 2440479,
+     "webp": 824454
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1114734,
-     "webp": 975080
+     "ktx2": 977491,
+     "webp": 1749284
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 739536,
-     "webp": 510886
+     "px": 4096,
+     "ktx2": 1381089,
+     "webp": 607886
     }
    },
    "granite-cobblemaw": {
     "base": {
-     "px": 2048,
-     "ktx2": 830217,
-     "webp": 801586
+     "px": 4096,
+     "ktx2": 2412294,
+     "webp": 998152
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 739949,
-     "webp": 527008
+     "px": 4096,
+     "ktx2": 1532872,
+     "webp": 731628
     }
    }
   },
   "attributes": {
-   "lo_body.002": [
+   "lo_body.001": [
     "JOINTS_0",
     "WEIGHTS_0",
     "POSITION",
@@ -851,25 +858,25 @@
  },
  "lite": {
   "file": "cobblemaw.lite.glb",
-  "build": "a58dd58cdc",
-  "bytes": 1188208,
-  "triangles": 11687,
+  "build": "e5eb677718",
+  "bytes": 1027704,
+  "triangles": 11725,
   "trianglesByMesh": {
-   "lo_body": 10110,
-   "lo_eyes": 624,
-   "lo_props": 952,
+   "lo_body": 8852,
+   "lo_eyes": 720,
+   "lo_props": 2152,
    "__variant_granite-cobblemaw": 1
   },
   "simplified": {
    "lo_body": {
-    "from": 63998,
-    "to": 10110
+    "from": 150000,
+    "to": 8852
    }
   },
   "joints": 28,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 637558,
+  "textureBytes": 530692,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

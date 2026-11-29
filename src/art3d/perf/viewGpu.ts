@@ -69,7 +69,7 @@ export async function createWebGPUView(opts: ViewOptions): Promise<PerfView> {
     pipeline?.dispose()
     for (const n of owned) n.dispose()
     owned = []
-    const f = levelFlags(level)
+    const f = levelFlags(level, opts.shadowPx)
     const p = ART.ultra.post
     setCoverage(scene, f.msaa)
     const scenePass = pass(scene, camera, { samples: f.msaa })
@@ -199,6 +199,11 @@ export async function createWebGPUView(opts: ViewOptions): Promise<PerfView> {
         n.outputNode = vec4(min(capped.add(g), vec3(ART.ultra.film.hdrMax)), output.a)
       }
       n.userData = { ...mat.userData, opacityRaw, opacityRamp, coverageOn: undefined }
+      if (mat.userData?.alphaAdds) {
+        // (Nov 28, opt-in: the sidecar's cards.alphaAdds) the card's blend as the WebGL material had it: colour replaces, alpha adds
+        n.setValues({ blending: mat.blending, blendEquation: mat.blendEquation, blendSrc: mat.blendSrc, blendDst: mat.blendDst,
+          blendEquationAlpha: mat.blendEquationAlpha, blendSrcAlpha: mat.blendSrcAlpha, blendDstAlpha: mat.blendDstAlpha })
+      }
       m.material = n
       mat.dispose()
     })
@@ -247,7 +252,7 @@ export async function createWebGPUView(opts: ViewOptions): Promise<PerfView> {
     },
     gpuMs: () => lastGpu,
     targetBytes() {
-      const f = levelFlags(level)
+      const f = levelFlags(level, opts.shadowPx)
       const px = size.w * size.dpr * size.h * size.dpr
       const main = px * (8 * Math.max(1, f.msaa) + 8 + 8 * Math.max(1, f.msaa) + 4 * Math.max(1, f.msaa))
       const ao = f.ao ? px * (f.aoHalf ? 0.25 : 1) * 4 : 0

@@ -4,17 +4,17 @@
  "plan": "quadruped",
  "version": 2,
  "heightUnits": 135,
- "restHeight": 0.8865,
+ "restHeight": 0.8874,
  "bounds": {
   "min": [
-   -0.211,
-   -0.4678,
-   -0.0017
+   -0.2198,
+   -0.4205,
+   0.0015
   ],
   "max": [
-   0.4635,
-   0.5596,
-   0.8865
+   0.4537,
+   0.5225,
+   0.8292
   ]
  },
  "bones": {
@@ -65,12 +65,13 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
+  "lo_fins": "fin",
   "lo_cards": "card",
   "lo_props_town-crier": "prop"
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy lenses (lo_eyes) with the bright whites, the dark brown iris, pupil, catchlights and the upper lash line baked into the body atlas; the plum mask band across the eyes, the brows, the nose, the wide smile with two tiny fangs and the whisker dots are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head, showing the closed lid (mask plum, sculpted and painted on the body under the lens).",
+  "note": "Fitted to the pictures: the eyes are glossy lenses (lo_eyes) draped into the face, painted from the turnaround's drawn eyes; the plum mask band, the brows, the nose, the closed smile and the whisker dots are painted into the body atlas from the turnaround, as drawn. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -141,17 +142,17 @@
  "review": {
   "centre": [
    0.08,
-   0.04,
-   0.42
+   0.05,
+   0.45
   ],
-  "size": 1.3,
+  "size": 1.6,
   "head": {
    "target": [
     0,
-    -0.29,
-    0.66
+    -0.33,
+    0.63
    ],
-   "size": 0.64
+   "size": 0.72
   }
  },
  "clips": {
@@ -696,26 +697,42 @@
    "faces": []
   }
  },
- "restHeightWithProps": 0.8865,
- "build": "a116f15d82",
+ "restHeightWithProps": 0.8292,
+ "restHeightMesh": 0.8292,
+ "cards": {
+  "edgeFade": [
+   0.35,
+   0.75
+  ]
+ },
+ "normal": {
+  "scale": 1
+ },
+ "body": {
+  "sheen": 0.45
+ },
+ "litePropsTris": 2400,
+ "budgetOverride": {
+  "triangles": 170000,
+  "atlasPx": 4096,
+  "downloadBytes": 29360128
+ },
+ "build": "3d7b89d230",
  "buildStats": {
   "cards": {
-   "total": 2749,
+   "total": 4121,
    "layers": [
-    1823,
-    193,
-    733
+    3467,
+    654
    ]
   },
   "tuftLocks": 0,
-  "lyingLocks": {
-   "head": 7919,
-   "body": 11455
-  },
-  "sourceTriangles": 2691016,
+  "lyingLocks": {},
+  "sourceTriangles": 723160,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
+   "lo_fins": 0,
    "lo_props_town-crier": 0
   }
  },
@@ -729,98 +746,99 @@
    "base": {
     "ktx2": "tumblefox_base.ktx2",
     "webp": "tumblefox_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "tumblefox_normal.ktx2",
     "webp": "tumblefox_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "tumblefox_orm.ktx2",
     "webp": "tumblefox_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "town-crier-tumblefox": {
    "base": {
     "ktx2": "tumblefox_town-crier_base.ktx2",
     "webp": "tumblefox_town-crier_base.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "glitch-tumblefox": {
    "base": {
     "ktx2": "tumblefox_glitch_base.ktx2",
     "webp": "tumblefox_glitch_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 64976,
+  "triangles": 122000,
   "trianglesByMesh": {
-   "lo_body": 52000,
-   "lo_cards": 10996,
-   "lo_eyes": 624,
+   "lo_body": 90000,
+   "lo_cards": 16484,
+   "lo_eyes": 720,
+   "lo_fins": 13440,
    "lo_props_town-crier": 1354,
    "__variant_town-crier-tumblefox": 1,
    "__variant_glitch-tumblefox": 1
   },
-  "vertices": 51020,
-  "cards": 2749,
-  "cardLayers": 3,
+  "vertices": 86379,
+  "cards": 4121,
+  "cardLayers": 2,
   "joints": 31,
   "animations": 32,
-  "animationBytes": 217364,
+  "animationBytes": 218420,
   "download": {
-   "glb": 5950928,
-   "glbKtx2": 5950928,
-   "glbWebp": 4340776,
+   "glb": 12342188,
+   "glbKtx2": 12342188,
+   "glbWebp": 7077772,
    "ktx2": {
-    "body": 2681963,
-    "variants": 1680528
+    "body": 4565612,
+    "variants": 5468906
    },
    "webp": {
-    "body": 1768198,
-    "variants": 984170
+    "body": 2519558,
+    "variants": 2250604
    },
-   "totalKtx2": 5950928,
-   "totalWebp": 4340776
+   "totalKtx2": 12342188,
+   "totalWebp": 7077772
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 797505,
-     "webp": 449908
+     "px": 4096,
+     "ktx2": 2607925,
+     "webp": 942078
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1083681,
-     "webp": 900852
+     "ktx2": 850370,
+     "webp": 1053838
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 800777,
-     "webp": 417438
+     "px": 4096,
+     "ktx2": 1107317,
+     "webp": 523642
     }
    },
    "town-crier-tumblefox": {
     "base": {
-     "px": 2048,
-     "ktx2": 820685,
-     "webp": 469964
+     "px": 4096,
+     "ktx2": 2624024,
+     "webp": 1029478
     }
    },
    "glitch-tumblefox": {
     "base": {
-     "px": 2048,
-     "ktx2": 859843,
-     "webp": 514206
+     "px": 4096,
+     "ktx2": 2844882,
+     "webp": 1221126
     }
    }
   },
@@ -852,6 +870,14 @@
     "TEXCOORD_0",
     "TANGENT"
    ],
+   "lo_fins": [
+    "JOINTS_0",
+    "WEIGHTS_0",
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0",
+    "TANGENT"
+   ],
    "lo_props_town-crier": [
     "JOINTS_0",
     "WEIGHTS_0",
@@ -873,26 +899,31 @@
  },
  "lite": {
   "file": "tumblefox.lite.glb",
-  "build": "c36a8a54fd",
-  "bytes": 1262292,
-  "triangles": 11698,
+  "build": "2f71c4a5ba",
+  "bytes": 1193464,
+  "triangles": 11839,
   "trianglesByMesh": {
-   "lo_body": 9718,
-   "lo_eyes": 624,
+   "lo_body": 6504,
+   "lo_eyes": 720,
+   "lo_fins": 3259,
    "lo_props_town-crier": 1354,
    "__variant_town-crier-tumblefox": 1,
    "__variant_glitch-tumblefox": 1
   },
   "simplified": {
+   "lo_fins": {
+    "from": 13440,
+    "to": 3259
+   },
    "lo_body": {
-    "from": 52000,
-    "to": 9718
+    "from": 90000,
+    "to": 6504
    }
   },
   "joints": 31,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 648716,
+  "textureBytes": 604282,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

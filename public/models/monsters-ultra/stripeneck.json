@@ -4,17 +4,17 @@
  "plan": "quadruped",
  "version": 2,
  "heightUnits": 300,
- "restHeight": 1.9711,
+ "restHeight": 1.972,
  "bounds": {
   "min": [
-   -0.2694,
-   -0.7489,
-   0
+   -0.283,
+   -0.8015,
+   0.0017
   ],
   "max": [
-   0.2693,
-   0.7274,
-   1.9711
+   0.2882,
+   0.6779,
+   1.9765
   ]
  },
  "bones": {
@@ -64,12 +64,12 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
-  "lo_cards": "card",
-  "lo_props": "prop"
+  "lo_fins": "fin",
+  "lo_cards": "card"
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy lenses (lo_eyes) with the brown iris, pupil, catchlights and the upper lash line baked into the atlas; the long lashes are small props on the blink bones (a blink folds them down onto the closed lid). The dark brows, the blush, the nostrils, the freckles and the small smile are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head.",
+  "note": "Fitted to the pictures: the eyes are glossy lenses (lo_eyes) draped into the face, painted from the turnaround's drawn eyes (the brown iris, the pupil, the catchlights, the dark lid line and lashes); the brows, the forehead's patches, the rosy cheeks, the cream muzzle with its nostrils and the small closed smile are painted into the body atlas from the turnaround, as drawn. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -127,7 +127,7 @@
  "review": {
   "centre": [
    0,
-   0.02,
+   0,
    0.98
   ],
   "size": 2.35,
@@ -135,7 +135,7 @@
    "target": [
     0,
     -0.5,
-    1.64
+    1.62
    ],
    "size": 0.95
   }
@@ -682,27 +682,42 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.9711,
- "litePropsTris": 4500,
- "build": "932fbe5ce7",
+ "restHeightWithProps": 1.9765,
+ "restHeightMesh": 1.9765,
+ "cards": {
+  "edgeFade": [
+   0.35,
+   0.75
+  ]
+ },
+ "normal": {
+  "scale": 1
+ },
+ "body": {
+  "sheen": 0.3
+ },
+ "budgetOverride": {
+  "triangles": 260000,
+  "atlasPx": 4096,
+  "downloadBytes": 31457280,
+  "cards": 10000
+ },
+ "build": "3166f95720",
  "buildStats": {
   "cards": {
-   "total": 1819,
+   "total": 7316,
    "layers": [
-    468,
-    1351
+    6483,
+    833
    ]
   },
   "tuftLocks": 0,
-  "lyingLocks": {
-   "head": 8605,
-   "body": 23901
-  },
-  "sourceTriangles": 4357496,
+  "lyingLocks": {},
+  "sourceTriangles": 1127272,
   "uvOverlapTexels": {
-   "lo_body": 1,
+   "lo_body": 0,
    "lo_eyes": 0,
-   "lo_props": 0
+   "lo_fins": 0
   }
  },
  "files": {
@@ -715,83 +730,83 @@
    "base": {
     "ktx2": "stripeneck_base.ktx2",
     "webp": "stripeneck_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "stripeneck_normal.ktx2",
     "webp": "stripeneck_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "stripeneck_orm.ktx2",
     "webp": "stripeneck_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "ezgi-stripeneck": {
    "base": {
     "ktx2": "stripeneck_ezgi_base.ktx2",
     "webp": "stripeneck_ezgi_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 68496,
+  "triangles": 180745,
   "trianglesByMesh": {
-   "lo_body": 53987,
-   "lo_cards": 7276,
-   "lo_eyes": 624,
-   "lo_props": 6608,
+   "lo_body": 130000,
+   "lo_cards": 29264,
+   "lo_eyes": 720,
+   "lo_fins": 20760,
    "__variant_ezgi-stripeneck": 1
   },
-  "vertices": 50251,
-  "cards": 1819,
+  "vertices": 127499,
+  "cards": 7316,
   "cardLayers": 2,
   "joints": 33,
   "animations": 32,
-  "animationBytes": 216944,
+  "animationBytes": 217612,
   "download": {
-   "glb": 4794384,
-   "glbKtx2": 4794384,
-   "glbWebp": 3653020,
+   "glb": 10434936,
+   "glbKtx2": 10434936,
+   "glbWebp": 6677808,
    "ktx2": {
-    "body": 2593878,
-    "variants": 708506
+    "body": 4676843,
+    "variants": 2691814
    },
    "webp": {
-    "body": 1801950,
-    "variants": 359084
+    "body": 2710268,
+    "variants": 901274
    },
-   "totalKtx2": 4794384,
-   "totalWebp": 3653020
+   "totalKtx2": 10434936,
+   "totalWebp": 6677808
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 753151,
-     "webp": 388626
+     "px": 4096,
+     "ktx2": 2725630,
+     "webp": 933076
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1063050,
-     "webp": 966692
+     "ktx2": 906094,
+     "webp": 1333822
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 777677,
-     "webp": 446632
+     "px": 4096,
+     "ktx2": 1045119,
+     "webp": 443370
     }
    },
    "ezgi-stripeneck": {
     "base": {
-     "px": 2048,
-     "ktx2": 708506,
-     "webp": 359084
+     "px": 4096,
+     "ktx2": 2691814,
+     "webp": 901274
     }
    }
   },
@@ -822,7 +837,7 @@
     "TEXCOORD_0",
     "TANGENT"
    ],
-   "lo_props": [
+   "lo_fins": [
     "JOINTS_0",
     "WEIGHTS_0",
     "POSITION",
@@ -839,29 +854,29 @@
  },
  "lite": {
   "file": "stripeneck.lite.glb",
-  "build": "634e35510a",
-  "bytes": 1054784,
-  "triangles": 11789,
+  "build": "d4faa2ecfe",
+  "bytes": 980448,
+  "triangles": 11811,
   "trianglesByMesh": {
-   "lo_body": 6800,
-   "lo_eyes": 624,
-   "lo_props": 4364,
+   "lo_body": 6056,
+   "lo_eyes": 720,
+   "lo_fins": 5034,
    "__variant_ezgi-stripeneck": 1
   },
   "simplified": {
-   "lo_props": {
-    "from": 6608,
-    "to": 4364
+   "lo_fins": {
+    "from": 20760,
+    "to": 5034
    },
    "lo_body": {
-    "from": 53987,
-    "to": 6800
+    "from": 130000,
+    "to": 6056
    }
   },
   "joints": 33,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 453270,
+  "textureBytes": 415318,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

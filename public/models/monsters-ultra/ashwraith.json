@@ -4,17 +4,17 @@
  "plan": "floater",
  "version": 2,
  "heightUnits": 165,
- "restHeight": 1.0664,
+ "restHeight": 1.0897,
  "bounds": {
   "min": [
-   -0.2931,
-   -0.2453,
-   0.2459
+   -0.4173,
+   -0.2693,
+   0.0697
   ],
   "max": [
-   0.286,
-   0.281,
-   1.0664
+   0.3404,
+   0.4008,
+   1.0897
   ]
  },
  "bones": {
@@ -148,7 +148,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "No face but two ember eyes in the dark of the hood: each eye is a matte crescent patch (lo_eyes) laid on the dark face egg, a hot core along its spine fading to ember and a thin halo, glowing (the glow map); a soft ember halo is painted on the face round each. No mouth (the jaw is merged into the head). Expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each crescent squashes onto a thin line and sinks into the face, where a faint arc is painted. The core's warm light, the embers, the cut edges and the cloth's underside by the hems glow too.",
+  "note": "Fitted to the pictures: no face but two ember crescents in the dark of the hood. Each eye is a lens (lo_eyes) draped on the face's dark egg, painted from the front view's own drawn crescent, glowing (the ORM alpha); under it the dark face and an ember line where it closes. No mouth (the jaw is merged into the head). Expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its glowing line. The embers in the folds, the underside and the wisps glow by the pictures' warm light. socket_core is the shroud's middle.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -156,11 +156,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.03,
+   "closed": 0.05,
    "closedXYZ": [
-    0.94,
-    0.03,
-    0.2
+    0.9,
+    0.05,
+    0.25
    ]
   },
   "eyeColor": "#FF6B3D"
@@ -207,17 +207,17 @@
  "review": {
   "centre": [
    0,
-   0.03,
-   0.56
+   0,
+   0.55
   ],
-  "size": 1.26,
+  "size": 1.25,
   "head": {
    "target": [
     0,
     -0.1,
     0.74
    ],
-   "size": 0.64
+   "size": 0.62
   }
  },
  "clips": {
@@ -722,20 +722,30 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.1189,
+ "restHeightWithProps": 1.0897,
  "normal": {
   "scale": 1
  },
  "body": {
-  "sheen": 0
+  "sheen": 0.15
  },
- "litePropsTris": 6000,
+ "litePropsTris": 4200,
+ "liteWebpQ": {
+  "base": 70,
+  "normal": 70,
+  "orm": 68
+ },
  "glow": {
-  "strength": 1.6,
+  "strength": 1.5,
   "tint": null,
-  "twinkle": 0.3
+  "twinkle": 0.25
  },
- "build": "c515a917ed",
+ "budgetOverride": {
+  "triangles": 300000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "66df739566",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -743,11 +753,11 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 864836,
+  "sourceTriangles": 1661852,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_props": 0,
+   "lo_props": 3,
    "lo_props_lantern-bearer": 0
   }
  },
@@ -761,83 +771,83 @@
    "base": {
     "ktx2": "ashwraith_base.ktx2",
     "webp": "ashwraith_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "ashwraith_normal.ktx2",
     "webp": "ashwraith_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "ashwraith_orm.ktx2",
     "webp": "ashwraith_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "lantern-bearer-ashwraith": {
    "base": {
     "ktx2": "ashwraith_lantern-bearer_base.ktx2",
     "webp": "ashwraith_lantern-bearer_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 80107,
+  "triangles": 131771,
   "trianglesByMesh": {
-   "lo_body": 40000,
-   "lo_eyes": 600,
-   "lo_props": 38424,
+   "lo_body": 120000,
+   "lo_eyes": 720,
+   "lo_props": 9968,
    "lo_props_lantern-bearer": 1082,
    "__variant_lantern-bearer-ashwraith": 1
   },
-  "vertices": 48515,
+  "vertices": 79171,
   "cards": 0,
   "cardLayers": 0,
   "joints": 46,
   "animations": 32,
-  "animationBytes": 441880,
+  "animationBytes": 424496,
   "download": {
-   "glb": 4321360,
-   "glbKtx2": 4321360,
-   "glbWebp": 3106140,
+   "glb": 11261872,
+   "glbKtx2": 11261872,
+   "glbWebp": 9051652,
    "ktx2": {
-    "body": 2117480,
-    "variants": 533836
+    "body": 6480860,
+    "variants": 2544959
    },
    "webp": {
-    "body": 1218824,
-    "variants": 217274
+    "body": 5604230,
+    "variants": 1211388
    },
-   "totalKtx2": 4321360,
-   "totalWebp": 3106140
+   "totalKtx2": 11261872,
+   "totalWebp": 9051652
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 624504,
-     "webp": 263906
+     "px": 4096,
+     "ktx2": 2785183,
+     "webp": 1295974
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 897361,
-     "webp": 585084
+     "ktx2": 1101605,
+     "webp": 2724786
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 595615,
-     "webp": 369834
+     "px": 4096,
+     "ktx2": 2594072,
+     "webp": 1583470
     }
    },
    "lantern-bearer-ashwraith": {
     "base": {
-     "px": 2048,
-     "ktx2": 533836,
-     "webp": 217274
+     "px": 4096,
+     "ktx2": 2544959,
+     "webp": 1211388
     }
    }
   },
@@ -883,34 +893,34 @@
  },
  "lite": {
   "file": "ashwraith.lite.glb",
-  "build": "85ebf75cf2",
-  "bytes": 1368908,
-  "triangles": 11831,
+  "build": "a561d6768c",
+  "bytes": 1536568,
+  "triangles": 11782,
   "trianglesByMesh": {
-   "lo_body": 5446,
-   "lo_eyes": 600,
-   "lo_props": 5626,
-   "lo_props_lantern-bearer": 158,
+   "lo_body": 6990,
+   "lo_eyes": 720,
+   "lo_props": 3674,
+   "lo_props_lantern-bearer": 397,
    "__variant_lantern-bearer-ashwraith": 1
   },
   "simplified": {
    "lo_props": {
-    "from": 38424,
-    "to": 5626
+    "from": 9968,
+    "to": 3674
    },
    "lo_props_lantern-bearer": {
     "from": 1082,
-    "to": 158
+    "to": 397
    },
    "lo_body": {
-    "from": 40000,
-    "to": 5446
+    "from": 120000,
+    "to": 6990
    }
   },
   "joints": 46,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 412320,
+  "textureBytes": 597024,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

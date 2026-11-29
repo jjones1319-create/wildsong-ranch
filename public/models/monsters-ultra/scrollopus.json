@@ -4,17 +4,17 @@
  "plan": "blob",
  "version": 2,
  "heightUnits": 165,
- "restHeight": 0.9751,
+ "restHeight": 0.9576,
  "bounds": {
   "min": [
-   -0.5157,
-   -0.5659,
-   -0.0008
+   -0.467,
+   -0.4487,
+   -0.0028
   ],
   "max": [
-   0.5635,
-   0.5761,
-   0.9751
+   0.4692,
+   0.3948,
+   0.9576
   ]
  },
  "bones": {
@@ -66,7 +66,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "Baked face: big glossy eyes (white, a big dark iris with two catchlights) behind round gold spectacle rims (no glass), the upper lids lowered a little, the left brow raised, a small sly smile; ink-spot freckles. Blinking scales the blink bones: each lens squashes onto its lash line and sinks, showing the closed lid sculpted under it. The mouth never opens.",
+  "note": "Fitted to the pictures: big dark glossy lenses (lo_eyes) draped on the face, painted from the drawn eyes (a violet-ringed dark iris, a black pupil, white catchlights, dark lashes on the upper lids) behind round gold spectacle rims (no glass); the brows, the rosy cheeks with their freckles and the small sly smile are the body atlas's paint. The face is turned 7.5 degrees to its left, as drawn. No face sheet and no morphs: expressions in clips' `faces` are hints only; the mouth never opens. Blinking scales the blink bones: each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -74,11 +74,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.04,
+   "closed": 0.05,
    "closedXYZ": [
-    0.78,
-    0.04,
-    0.18
+    0.8,
+    0.05,
+    0.2
    ]
   },
   "eyeColor": "#1E1E2E"
@@ -112,16 +112,16 @@
   "centre": [
    0,
    -0.03,
-   0.53
+   0.5
   ],
-  "size": 1.55,
+  "size": 1.6,
   "head": {
    "target": [
-    0,
+    0.035,
     -0.2,
-    0.63
+    0.68
    ],
-   "size": 0.6
+   "size": 0.66
   }
  },
  "clips": {
@@ -626,15 +626,20 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.0894,
+ "restHeightWithProps": 1.0773,
  "normal": {
-  "scale": 1.3
+  "scale": 1.1
  },
  "body": {
-  "sheen": 0.12
+  "sheen": 0.03
  },
  "litePropsTris": 5200,
- "build": "5a8066d81c",
+ "budgetOverride": {
+  "triangles": 300000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "267212473d",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -642,7 +647,7 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1591160,
+  "sourceTriangles": 2902420,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
@@ -659,67 +664,67 @@
    "base": {
     "ktx2": "scrollopus_base.ktx2",
     "webp": "scrollopus_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "scrollopus_normal.ktx2",
     "webp": "scrollopus_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "scrollopus_orm.ktx2",
     "webp": "scrollopus_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 81080,
+  "triangles": 249183,
   "trianglesByMesh": {
-   "lo_body": 66000,
-   "lo_eyes": 624,
-   "lo_props": 14456
+   "lo_body": 239999,
+   "lo_eyes": 720,
+   "lo_props": 8464
   },
-  "vertices": 56354,
+  "vertices": 142108,
   "cards": 0,
   "cardLayers": 0,
   "joints": 47,
   "animations": 32,
-  "animationBytes": 378424,
+  "animationBytes": 375396,
   "download": {
-   "glb": 6450460,
-   "glbKtx2": 6450460,
-   "glbWebp": 3221904,
+   "glb": 13680836,
+   "glbKtx2": 13680836,
+   "glbWebp": 6518792,
    "ktx2": {
-    "body": 4626168,
+    "body": 10241559,
     "variants": 0
    },
    "webp": {
-    "body": 1397628,
+    "body": 3079550,
     "variants": 0
    },
-   "totalKtx2": 6450460,
-   "totalWebp": 3221904
+   "totalKtx2": 13680836,
+   "totalWebp": 6518792
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 2882827,
-     "webp": 324692
+     "px": 4096,
+     "ktx2": 7699715,
+     "webp": 648796
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1029818,
-     "webp": 722748
+     "ktx2": 866112,
+     "webp": 1665734
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 713523,
-     "webp": 350188
+     "px": 4096,
+     "ktx2": 1675732,
+     "webp": 765020
     }
    }
   },
@@ -753,28 +758,28 @@
  },
  "lite": {
   "file": "scrollopus.lite.glb",
-  "build": "49b18a0e83",
-  "bytes": 1300376,
-  "triangles": 11810,
+  "build": "92ce1335e6",
+  "bytes": 1222032,
+  "triangles": 11812,
   "trianglesByMesh": {
-   "lo_body": 6142,
-   "lo_eyes": 624,
+   "lo_body": 6048,
+   "lo_eyes": 720,
    "lo_props": 5044
   },
   "simplified": {
    "lo_props": {
-    "from": 14456,
+    "from": 8464,
     "to": 5044
    },
    "lo_body": {
-    "from": 66000,
-    "to": 6142
+    "from": 239999,
+    "to": 6048
    }
   },
   "joints": 47,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 352164,
+  "textureBytes": 324970,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

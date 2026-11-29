@@ -147,6 +147,15 @@ export function cardEdgeFadeOf(sidecar: unknown): readonly [number, number] | nu
 }
 
 /**
+ * (Nov 28, Galeheron; opt-in) The sidecar's `cards: { alphaAdds: true }` (a recipe's CARD_ALPHA_ADDS): the look's cards
+ * write their colour but only add to the target's alpha (film content.ts), so their partial coverage never lets the page
+ * behind the canvas show through as a light outline. Anything else: false, as before.
+ */
+export function cardAlphaAddsOf(sidecar: unknown): boolean {
+  return (sidecar as { cards?: { alphaAdds?: unknown } } | null)?.cards?.alphaAdds === true
+}
+
+/**
  * The sidecar's `normal: { scale }` (a recipe's NORMAL_SCALE): how strongly a look's body and props show their normal
  * map (Hearthwing's scales want more relief than fur). Null when absent or invalid (finite, 0 < scale ≤ 2): the film's
  * default (film.normalScale).

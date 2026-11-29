@@ -18,7 +18,16 @@ import { installFilmToneMapping, studioEnvironmentScene } from './content.ts'
 export type Backend = 'webgl' | 'webgpu'
 export type Level = (typeof ART.ultra.levels)[number]
 
-export interface ViewOptions { canvas: HTMLCanvasElement; width: number; height: number; dpr: number; cinematic: boolean; focus: number }
+export interface ViewOptions {
+  canvas: HTMLCanvasElement
+  width: number
+  height: number
+  dpr: number
+  cinematic: boolean
+  focus: number
+  /** The key light's shadow map at full quality (px; the 3D world's sun is wider than an arena). Default: the studio's. */
+  shadowPx?: number
+}
 
 export interface PerfView {
   backend: Backend
@@ -111,13 +120,13 @@ interface CoverageMaterial {
 }
 
 /** The levels a view applies, from 'all' down to 'no-msaa' (each includes the ones before it). */
-export function levelFlags(level: Level) {
+export function levelFlags(level: Level, fullShadowPx: number = ART.ultra.studio.shadowMapPx) {
   const L = ART.ultra.levels
   const i = L.indexOf(level)
   return {
     aoHalf: i >= L.indexOf('ao-half'),
     bloom: i < L.indexOf('no-bloom'),
-    shadowPx: i >= L.indexOf('shadow-1024') ? 1024 : ART.ultra.studio.shadowMapPx,
+    shadowPx: i >= L.indexOf('shadow-1024') ? Math.min(fullShadowPx, Math.max(1024, fullShadowPx / 2)) : fullShadowPx,
     ao: i < L.indexOf('no-ao'),
     msaa: i >= L.indexOf('no-msaa') ? 0 : i >= L.indexOf('msaa-2') ? 2 : ART.ultra.post.msaa,
   }
@@ -202,7 +211,7 @@ export function createWebGLView(opts: ViewOptions): PerfView {
   /** The current level on the built chain: passes on or off, the AO's resolution, MSAA samples, the shadow map. */
   function applyLevel(): void {
     if (!composer || !gtao || !bloom || !scene) return
-    const f = levelFlags(level)
+    const f = levelFlags(level, opts.shadowPx)
     gtao.enabled = f.ao
     bloom.enabled = f.bloom
     const w = Math.round(size.w * size.dpr)
@@ -286,7 +295,7 @@ export function createWebGLView(opts: ViewOptions): PerfView {
     },
     gpuMs: () => lastGpu,
     targetBytes() {
-      const f = levelFlags(level)
+      const f = levelFlags(level, opts.shadowPx)
       const px = size.w * size.dpr * size.h * size.dpr
       // half-float colour (8 B) × MSAA samples + resolve, depth (4 B), two composer buffers, AO (normals + AO), bloom mips
       const main = px * (8 * Math.max(1, f.msaa) + 8 + 4 * Math.max(1, f.msaa))

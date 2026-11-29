@@ -4,17 +4,17 @@
  "plan": "quadruped",
  "version": 2,
  "heightUnits": 165,
- "restHeight": 1.0947,
+ "restHeight": 1.0846,
  "bounds": {
   "min": [
-   -0.2312,
-   -0.6164,
-   -0.0016
+   -0.2027,
+   -0.6299,
+   0.0015
   ],
   "max": [
-   0.2309,
-   0.8873,
-   1.0947
+   0.2035,
+   1.0406,
+   0.9883
   ]
  },
  "bones": {
@@ -64,12 +64,13 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
+  "lo_fins": "fin",
   "lo_cards": "card",
   "lo_props": "prop"
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy gold lenses (lo_eyes) with the iris, the oval pupil, the catchlights and the upper lash line baked into the body atlas; the brows, the eye rings, the cheek ember dashes, the nose, the cat smile and the whisker dots are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head, showing the closed lid sculpted and painted under it. The embers (the spine herringbone, the tail end, the ear tufts, the cheek dashes, the claws) are painted in the atlas. The mouth opens: the lips are cut along the crease under the whisker pads, the lower jaw rides the jaw bone, and a mouth prop (palate, tongue, throat and two small fangs, inside the lips) shows when it does.",
+  "note": "Fitted to the pictures: the eyes are glossy gold lenses (lo_eyes) draped into the face, painted from the neutral face's eye; the brows, the forehead's ember mark, the cheek dashes, the nose, the closed cat smile and the whisker dots are painted into the body atlas from the turnaround, as drawn. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it. The embers, the claw tips and the flames glow (ORM alpha).",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -79,7 +80,7 @@
    "axis": "y",
    "closed": 0.04,
    "closedXYZ": [
-    0.74,
+    0.72,
     0.04,
     0.2
    ]
@@ -130,14 +131,14 @@
    0.17,
    0.55
   ],
-  "size": 2.05,
+  "size": 2.1,
   "head": {
    "target": [
     0,
-    -0.40891780846938425,
-    0.8617403147768153
+    -0.42,
+    0.86
    ],
-   "size": 0.74
+   "size": 0.78
   }
  },
  "clips": {
@@ -682,31 +683,46 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.2204,
- "litePropsTris": 5700,
+ "restHeightWithProps": 1.1607,
+ "restHeightMesh": 0.9883,
+ "cards": {
+  "edgeFade": [
+   0.35,
+   0.75
+  ]
+ },
+ "normal": {
+  "scale": 1
+ },
+ "body": {
+  "sheen": 0.2
+ },
+ "litePropsTris": 5200,
  "glow": {
   "strength": 1,
   "tint": null
  },
- "build": "0240bdff9c",
+ "budgetOverride": {
+  "triangles": 170000,
+  "atlasPx": 4096,
+  "downloadBytes": 25165824
+ },
+ "build": "51d455f8ab",
  "buildStats": {
   "cards": {
-   "total": 3040,
+   "total": 4101,
    "layers": [
-    1722,
-    858,
-    460
+    3741,
+    360
    ]
   },
   "tuftLocks": 0,
-  "lyingLocks": {
-   "head": 12243,
-   "body": 18465
-  },
-  "sourceTriangles": 3893610,
+  "lyingLocks": {},
+  "sourceTriangles": 694164,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
+   "lo_fins": 0,
    "lo_props": 0
   }
  },
@@ -720,83 +736,84 @@
    "base": {
     "ktx2": "cinderlynx_base.ktx2",
     "webp": "cinderlynx_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "cinderlynx_normal.ktx2",
     "webp": "cinderlynx_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "cinderlynx_orm.ktx2",
     "webp": "cinderlynx_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "bonfire-cinderlynx": {
    "base": {
     "ktx2": "cinderlynx_bonfire_base.ktx2",
     "webp": "cinderlynx_bonfire_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 68337,
+  "triangles": 149981,
   "trianglesByMesh": {
-   "lo_body": 50000,
-   "lo_cards": 12160,
-   "lo_eyes": 624,
-   "lo_props": 5552,
+   "lo_body": 90000,
+   "lo_cards": 16404,
+   "lo_eyes": 720,
+   "lo_fins": 13440,
+   "lo_props": 29416,
    "__variant_bonfire-cinderlynx": 1
   },
-  "vertices": 55667,
-  "cards": 3040,
-  "cardLayers": 3,
-  "joints": 30,
+  "vertices": 103813,
+  "cards": 4101,
+  "cardLayers": 2,
+  "joints": 31,
   "animations": 32,
-  "animationBytes": 209700,
+  "animationBytes": 218788,
   "download": {
-   "glb": 5212160,
-   "glbKtx2": 5212160,
-   "glbWebp": 4115148,
+   "glb": 11821140,
+   "glbKtx2": 11821140,
+   "glbWebp": 8097732,
    "ktx2": {
-    "body": 2839717,
-    "variants": 750787
+    "body": 6493513,
+    "variants": 2863913
    },
    "webp": {
-    "body": 2036628,
-    "variants": 456874
+    "body": 4528202,
+    "variants": 1105864
    },
-   "totalKtx2": 5212160,
-   "totalWebp": 4115148
+   "totalKtx2": 11821140,
+   "totalWebp": 8097732
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 768736,
-     "webp": 480904
+     "px": 4096,
+     "ktx2": 2937197,
+     "webp": 1089278
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1103478,
-     "webp": 911012
+     "ktx2": 895923,
+     "webp": 1327192
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 967503,
-     "webp": 644712
+     "px": 4096,
+     "ktx2": 2660393,
+     "webp": 2111732
     }
    },
    "bonfire-cinderlynx": {
     "base": {
-     "px": 2048,
-     "ktx2": 750787,
-     "webp": 456874
+     "px": 4096,
+     "ktx2": 2863913,
+     "webp": 1105864
     }
    }
   },
@@ -827,6 +844,14 @@
     "TEXCOORD_0",
     "TANGENT"
    ],
+   "lo_fins": [
+    "JOINTS_0",
+    "WEIGHTS_0",
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0",
+    "TANGENT"
+   ],
    "lo_props": [
     "JOINTS_0",
     "WEIGHTS_0",
@@ -844,25 +869,34 @@
  },
  "lite": {
   "file": "cinderlynx.lite.glb",
-  "build": "8539d1698a",
-  "bytes": 1291816,
-  "triangles": 11825,
+  "build": "683a43702e",
+  "bytes": 1289444,
+  "triangles": 11909,
   "trianglesByMesh": {
-   "lo_body": 5648,
-   "lo_eyes": 624,
-   "lo_props": 5552,
+   "lo_body": 2886,
+   "lo_eyes": 720,
+   "lo_fins": 3259,
+   "lo_props": 5043,
    "__variant_bonfire-cinderlynx": 1
   },
   "simplified": {
+   "lo_fins": {
+    "from": 13440,
+    "to": 3259
+   },
+   "lo_props": {
+    "from": 29416,
+    "to": 5043
+   },
    "lo_body": {
-    "from": 50000,
-    "to": 5648
+    "from": 90000,
+    "to": 2886
    }
   },
-  "joints": 30,
+  "joints": 31,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 676178,
+  "textureBytes": 705618,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

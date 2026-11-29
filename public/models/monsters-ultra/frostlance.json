@@ -4,17 +4,17 @@
  "plan": "floater",
  "version": 2,
  "heightUnits": 135,
- "restHeight": 0.8884,
+ "restHeight": 0.8874,
  "bounds": {
   "min": [
-   -0.2594,
-   -0.4564,
-   0.296
+   -0.2338,
+   -0.4308,
+   0.3536
   ],
   "max": [
-   0.2594,
-   0.5762,
-   0.8884
+   0.2338,
+   0.5339,
+   0.8958
   ]
  },
  "bones": {
@@ -70,7 +70,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "The face is baked on the head: the eyes are glossy lenses (lo_eyes) with the blue iris, the pupil and two catchlights painted in; the closed smile, the brows and the closed lids' lash lines are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only; the mouth never opens. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the painted lash line and sinks under the skin. The glow (ORM alpha, untinted, steady) is a soft fill on the underside (the studio light never reaches the white belly) and a faint light on the tusk's ridges and the fins' and the fluke's frost. socket_tusk is the tusk's point (the ice-lance effects), socket_tail the fluke (the snowflake trail).",
+  "note": "Fitted to the pictures: big glossy lenses (lo_eyes) draped into the face, painted from the details sheet's big eye (a deep blue iris, a black pupil, two catchlights, a thin white crescent); the brows, the freckles and the small closed smile are the pictures' paint in the body atlas. No face sheet and no morphs: expressions in clips' `faces` are hints only; the mouth never opens. Blinking scales the blink bones: each lens squashes onto its lash line, showing the closed lid painted under it. The glow (ORM alpha, untinted, steady) is a faint light in the tusk's ice and the fins' and the fluke's frosted edges. socket_tusk is the tusk's point (the ice-lance effects), socket_tail the fluke (the snowflake trail).",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -114,18 +114,19 @@
  "review": {
   "centre": [
    0,
-   0.12,
+   0.1,
    0.6
   ],
-  "size": 1.65,
+  "size": 1.7,
   "head": {
    "target": [
     0,
     -0.27,
-    0.7
+    0.68
    ],
    "size": 0.62
-  }
+  },
+  "portraitZoom": 1.8
  },
  "clips": {
   "idle": {
@@ -629,20 +630,26 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.0015,
+ "restHeightWithProps": 0.9356,
+ "restHeightMesh": 0.8958,
  "normal": {
   "scale": 0.85
  },
  "body": {
-  "sheen": 0.06
+  "sheen": 0.08
  },
- "litePropsTris": 4500,
+ "litePropsTris": 5000,
  "glow": {
   "strength": 0.5,
   "tint": null,
   "twinkle": 0
  },
- "build": "cd941c7801",
+ "budgetOverride": {
+  "triangles": 300000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "f8cf59e167",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -650,11 +657,11 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 761464,
+  "sourceTriangles": 744430,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_props": 0
+   "lo_props": 6
   }
  },
  "files": {
@@ -667,72 +674,72 @@
    "base": {
     "ktx2": "frostlance_base.ktx2",
     "webp": "frostlance_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "frostlance_normal.ktx2",
     "webp": "frostlance_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "frostlance_orm.ktx2",
     "webp": "frostlance_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 76864,
+  "triangles": 154538,
   "trianglesByMesh": {
-   "lo_body": 44000,
-   "lo_eyes": 832,
-   "lo_props": 32032
+   "lo_body": 90000,
+   "lo_eyes": 720,
+   "lo_props": 63818
   },
-  "vertices": 44043,
+  "vertices": 83830,
   "cards": 0,
   "cardLayers": 0,
   "joints": 16,
   "animations": 32,
-  "animationBytes": 115748,
+  "animationBytes": 114564,
   "download": {
-   "glb": 2229988,
-   "glbKtx2": 2229988,
-   "glbWebp": 1655564,
+   "glb": 5826620,
+   "glbKtx2": 5826620,
+   "glbWebp": 4179200,
    "ktx2": {
-    "body": 1200542,
+    "body": 4076189,
     "variants": 0
    },
    "webp": {
-    "body": 626148,
+    "body": 2428782,
     "variants": 0
    },
-   "totalKtx2": 2229988,
-   "totalWebp": 1655564
+   "totalKtx2": 5826620,
+   "totalWebp": 4179200
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 474028,
-     "webp": 240534
+     "px": 4096,
+     "ktx2": 2273879,
+     "webp": 852124
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 398869,
-     "webp": 160696
+     "ktx2": 474549,
+     "webp": 546802
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 327645,
-     "webp": 224918
+     "px": 4096,
+     "ktx2": 1327761,
+     "webp": 1029856
     }
    }
   },
   "attributes": {
-   "lo_body.002": [
+   "lo_body.001": [
     "JOINTS_0",
     "WEIGHTS_0",
     "POSITION",
@@ -761,28 +768,28 @@
  },
  "lite": {
   "file": "frostlance.lite.glb",
-  "build": "8c510ac552",
-  "bytes": 570484,
-  "triangles": 11794,
+  "build": "74b8c64511",
+  "bytes": 697332,
+  "triangles": 11806,
   "trianglesByMesh": {
-   "lo_body": 6598,
-   "lo_eyes": 832,
-   "lo_props": 4364
+   "lo_body": 6236,
+   "lo_eyes": 720,
+   "lo_props": 4850
   },
   "simplified": {
    "lo_props": {
-    "from": 32032,
-    "to": 4364
+    "from": 63818,
+    "to": 4850
    },
    "lo_body": {
-    "from": 44000,
-    "to": 6598
+    "from": 90000,
+    "to": 6236
    }
   },
   "joints": 16,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 213772,
+  "textureBytes": 310426,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

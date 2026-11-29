@@ -4,17 +4,17 @@
  "plan": "insect",
  "version": 2,
  "heightUnits": 165,
- "restHeight": 1.0903,
+ "restHeight": 1.0835,
  "bounds": {
   "min": [
-   -0.2418,
-   -0.2435,
-   0.1132
+   -0.261,
+   -0.2375,
+   0.1272
   ],
   "max": [
-   0.2472,
-   0.2048,
-   1.0903
+   0.2613,
+   0.2189,
+   1.0835
   ]
  },
  "bones": {
@@ -61,11 +61,12 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
+  "lo_cards": "card",
   "lo_props": "prop"
  },
  "face": {
   "mode": "baked",
-  "note": "Baked face: big glossy lenses, a deep pupil inside a violet iris that glows at the bottom, two catchlights; a dark liner over each eye with three lashes at the outer corner; a rose blush under each eye, a tiny rose nose and a little closed smile. Blinking squashes each lens onto its lash line and sinks it, showing a lavender lid with a dark lash line. The mouth does not open (a tiny mouth in the fuzz).",
+  "note": "Fitted to the pictures: big glossy lenses (lo_eyes) draped into the face, painted from the details sheet's big eye (a deep violet iris, a black pupil, two catchlights, a thin white crescent); the lid lines, the rose blush, the tiny nose and the closed smile are the pictures' paint in the body atlas. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones: each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -73,11 +74,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.06,
+   "closed": 0.05,
    "closedXYZ": [
-    0.95,
-    0.06,
-    0.12
+    0.9,
+    0.05,
+    0.25
    ]
   },
   "eyeColor": "#1B1424"
@@ -95,7 +96,7 @@
    },
    "orm": true,
    "glow": {
-    "strength": 0.6,
+    "strength": 0.55,
     "tint": null
    },
    "holder": "__variant_moonlit-velvesper"
@@ -110,7 +111,7 @@
   "crescent": "#F7E7B5"
  },
  "atlas": {
-  "strip": 0,
+  "strip": 0.125,
   "cells": 8,
   "lockCells": [
    0,
@@ -128,15 +129,15 @@
  "review": {
   "centre": [
    0,
-   0.12,
-   0.7
+   0.05,
+   0.72
   ],
   "size": 2,
   "head": {
    "target": [
     0,
-    -0.08,
-    0.93
+    -0.1,
+    0.92
    ],
    "size": 0.62
   },
@@ -161,7 +162,8 @@
     "battle_idle",
     0.75
    ]
-  ]
+  ],
+  "portraitZoom": 1.3
  },
  "clips": {
   "idle": {
@@ -665,29 +667,46 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.3455,
+ "restHeightWithProps": 1.3681,
+ "cards": {
+  "edgeFade": [
+   0.3,
+   0.72
+  ]
+ },
  "normal": {
-  "scale": 0.8
+  "scale": 0.9
+ },
+ "body": {
+  "sheen": 0.7
  },
  "litePropsTris": 6000,
  "glow": {
-  "strength": 0.6,
+  "strength": 0.55,
   "tint": null,
   "twinkle": 0
  },
- "build": "90ea0265a0",
+ "budgetOverride": {
+  "triangles": 300000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "101ffe5299",
  "buildStats": {
   "cards": {
-   "total": 0,
-   "layers": []
+   "total": 4263,
+   "layers": [
+    3216,
+    1047
+   ]
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1444560,
+  "sourceTriangles": 918584,
   "uvOverlapTexels": {
    "lo_body": 1,
    "lo_eyes": 0,
-   "lo_props": 5
+   "lo_props": 2
   }
  },
  "files": {
@@ -700,92 +719,93 @@
    "base": {
     "ktx2": "velvesper_base.ktx2",
     "webp": "velvesper_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "velvesper_normal.ktx2",
     "webp": "velvesper_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "velvesper_orm.ktx2",
     "webp": "velvesper_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "moonlit-velvesper": {
    "base": {
     "ktx2": "velvesper_moonlit_base.ktx2",
     "webp": "velvesper_moonlit_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "orm": {
     "ktx2": "velvesper_moonlit_orm.ktx2",
     "webp": "velvesper_moonlit_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 63275,
+  "triangles": 152193,
   "trianglesByMesh": {
-   "lo_body": 51998,
-   "lo_eyes": 484,
-   "lo_props": 10792,
+   "lo_body": 110000,
+   "lo_cards": 17052,
+   "lo_eyes": 720,
+   "lo_props": 24420,
    "__variant_moonlit-velvesper": 1
   },
-  "vertices": 44155,
-  "cards": 0,
-  "cardLayers": 0,
+  "vertices": 104306,
+  "cards": 4263,
+  "cardLayers": 2,
   "joints": 33,
   "animations": 32,
-  "animationBytes": 420412,
+  "animationBytes": 425260,
   "download": {
-   "glb": 6404368,
-   "glbKtx2": 6404368,
-   "glbWebp": 3114576,
+   "glb": 17220804,
+   "glbKtx2": 17220804,
+   "glbWebp": 6122520,
    "ktx2": {
-    "body": 3906036,
-    "variants": 1011273
+    "body": 11091559,
+    "variants": 3374840
    },
    "webp": {
-    "body": 1145366,
-    "variants": 482160
+    "body": 2266076,
+    "variants": 1102100
    },
-   "totalKtx2": 6404368,
-   "totalWebp": 3114576
+   "totalKtx2": 17220804,
+   "totalWebp": 6122520
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 2551758,
-     "webp": 280924
+     "px": 4096,
+     "ktx2": 9312419,
+     "webp": 647168
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 919103,
-     "webp": 615296
+     "ktx2": 811939,
+     "webp": 1129930
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 435175,
-     "webp": 249146
+     "px": 4096,
+     "ktx2": 967201,
+     "webp": 488978
     }
    },
    "moonlit-velvesper": {
     "base": {
-     "px": 2048,
-     "ktx2": 592806,
-     "webp": 246710
+     "px": 4096,
+     "ktx2": 2300571,
+     "webp": 616198
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 418467,
-     "webp": 235450
+     "px": 4096,
+     "ktx2": 1074269,
+     "webp": 485902
     }
    }
   },
@@ -793,6 +813,16 @@
    "lo_body.001": [
     "JOINTS_0",
     "WEIGHTS_0",
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0",
+    "TANGENT"
+   ],
+   "lo_cards": [
+    "JOINTS_0",
+    "WEIGHTS_0",
+    "COLOR_0",
+    "COLOR_1",
     "POSITION",
     "NORMAL",
     "TEXCOORD_0",
@@ -823,29 +853,29 @@
  },
  "lite": {
   "file": "velvesper.lite.glb",
-  "build": "72363d17bb",
-  "bytes": 1299016,
-  "triangles": 11829,
+  "build": "a16169cd43",
+  "bytes": 1239508,
+  "triangles": 11835,
   "trianglesByMesh": {
-   "lo_body": 5526,
-   "lo_eyes": 484,
-   "lo_props": 5818,
+   "lo_body": 5294,
+   "lo_eyes": 720,
+   "lo_props": 5820,
    "__variant_moonlit-velvesper": 1
   },
   "simplified": {
    "lo_props": {
-    "from": 10792,
-    "to": 5818
+    "from": 24420,
+    "to": 5820
    },
    "lo_body": {
-    "from": 51998,
-    "to": 5526
+    "from": 110000,
+    "to": 5294
    }
   },
   "joints": 33,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 430064,
+  "textureBytes": 402816,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

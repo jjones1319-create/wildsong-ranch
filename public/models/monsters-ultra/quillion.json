@@ -4,17 +4,17 @@
  "plan": "biped",
  "version": 2,
  "heightUnits": 135,
- "restHeight": 0.8249,
+ "restHeight": 0.8874,
  "bounds": {
   "min": [
-   -0.3006,
-   -0.1952,
-   -0.0036
+   -0.3608,
+   -0.2393,
+   0.001
   ],
   "max": [
-   0.3006,
-   0.342,
-   0.8249
+   0.3608,
+   0.327,
+   0.9294
   ]
  },
  "bones": {
@@ -90,11 +90,12 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
+  "lo_fins": "fin",
   "lo_props": "prop"
  },
  "face": {
   "mode": "baked",
-  "note": "The eyes are glossy dark lenses (lo_eyes) with the brown iris, the pupil, the catchlights and the upper lash line baked into the body atlas; the brows, the blush, the nose and the smile are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the closed lid's lash line and sinks into the head. The jaw moves the lower jaw's skin (the smile opens in the happy clips and the strike).",
+  "note": "Fitted to the pictures: the warm dark-brown eyes are glossy lenses (lo_eyes) draped into the face, painted from the turnaround's drawn eyes (the brown iris, the pupil, the catch-lights, the dark lid line); the brows, the rosy cheeks, the cream muzzle and the closed smile are painted into the body atlas from the turnaround, the nose a glossy black button. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -104,7 +105,7 @@
    "axis": "y",
    "closed": 0.04,
    "closedXYZ": [
-    0.74,
+    0.72,
     0.04,
     0.2
    ]
@@ -124,7 +125,7 @@
    },
    "orm": true,
    "glow": {
-    "strength": 0.4,
+    "strength": 0.2,
     "tint": null
    },
    "holder": "__variant_champion-quillion"
@@ -157,17 +158,17 @@
  "review": {
   "centre": [
    0,
-   0.08,
-   0.45
+   0.07,
+   0.5
   ],
-  "size": 1.25,
+  "size": 1.45,
   "head": {
    "target": [
     0,
     -0.06,
-    0.64
+    0.7
    ],
-   "size": 0.52
+   "size": 0.62
   }
  },
  "clips": {
@@ -312,7 +313,7 @@
    "loop": true,
    "hold": false,
    "seconds": 1,
-   "rootSpeed": 0.3333,
+   "rootSpeed": 0.2833,
    "markers": [
     {
      "name": "step",
@@ -334,7 +335,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 0.4951,
+   "rootSpeed": 0.4378,
    "markers": [
     {
      "name": "step",
@@ -393,7 +394,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.122,
+   "rootSpeed": 0.1078,
    "markers": [
     {
      "name": "step",
@@ -415,7 +416,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.0976,
+   "rootSpeed": 0.0863,
    "markers": [
     {
      "name": "step",
@@ -437,7 +438,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 0.7056,
+   "rootSpeed": 0.6239,
    "markers": [
     {
      "name": "step",
@@ -585,7 +586,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.1307,
+   "rootSpeed": 0.1155,
    "markers": [
     {
      "name": "step",
@@ -607,7 +608,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.1307,
+   "rootSpeed": 0.1155,
    "markers": [
     {
      "name": "step",
@@ -672,27 +673,43 @@
    "faces": []
   }
  },
- "restHeightWithProps": 0.9062,
- "litePropsTris": 7000,
+ "restHeightWithProps": 0.9639,
+ "restHeightMesh": 0.9294,
+ "normal": {
+  "scale": 1
+ },
+ "body": {
+  "sheen": 0.15
+ },
+ "litePropsTris": 5600,
+ "liteFinsTris": 500,
+ "liteWebpQ": {
+  "base": 46,
+  "normal": 46,
+  "orm": 42
+ },
  "glow": {
-  "strength": 0.4,
+  "strength": 0.2,
   "tint": null
  },
- "build": "3eadff4559",
+ "budgetOverride": {
+  "triangles": 360000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "b583c17d4f",
  "buildStats": {
   "cards": {
    "total": 0,
    "layers": []
   },
   "tuftLocks": 0,
-  "lyingLocks": {
-   "head": 6375,
-   "body": 13581
-  },
-  "sourceTriangles": 2654186,
+  "lyingLocks": {},
+  "sourceTriangles": 1185074,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
+   "lo_fins": 0,
    "lo_props": 0
   }
  },
@@ -706,92 +723,93 @@
    "base": {
     "ktx2": "quillion_base.ktx2",
     "webp": "quillion_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "quillion_normal.ktx2",
     "webp": "quillion_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "quillion_orm.ktx2",
     "webp": "quillion_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "champion-quillion": {
    "base": {
     "ktx2": "quillion_champion_base.ktx2",
     "webp": "quillion_champion_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "orm": {
     "ktx2": "quillion_champion_orm.ktx2",
     "webp": "quillion_champion_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 62701,
+  "triangles": 149651,
   "trianglesByMesh": {
-   "lo_body": 44000,
-   "lo_eyes": 1088,
-   "lo_props": 17612,
+   "lo_body": 110000,
+   "lo_eyes": 720,
+   "lo_fins": 13440,
+   "lo_props": 25490,
    "__variant_champion-quillion": 1
   },
-  "vertices": 40042,
+  "vertices": 104961,
   "cards": 0,
   "cardLayers": 0,
   "joints": 37,
   "animations": 32,
-  "animationBytes": 285808,
+  "animationBytes": 281388,
   "download": {
-   "glb": 4708752,
-   "glbKtx2": 4708752,
-   "glbWebp": 3587348,
+   "glb": 10775080,
+   "glbKtx2": 10775080,
+   "glbWebp": 8516248,
    "ktx2": {
-    "body": 2535251,
-    "variants": 1412291
+    "body": 5518997,
+    "variants": 4469713
    },
    "webp": {
-    "body": 1715634,
-    "variants": 760066
+    "body": 4578368,
+    "variants": 2325792
    },
-   "totalKtx2": 4708752,
-   "totalWebp": 3587348
+   "totalKtx2": 10775080,
+   "totalWebp": 8516248
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 751777,
-     "webp": 422278
+     "px": 4096,
+     "ktx2": 2582639,
+     "webp": 1272410
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1127075,
-     "webp": 987416
+     "ktx2": 1068747,
+     "webp": 2264074
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 656399,
-     "webp": 305940
+     "px": 4096,
+     "ktx2": 1867611,
+     "webp": 1041884
     }
    },
    "champion-quillion": {
     "base": {
-     "px": 2048,
-     "ktx2": 755892,
-     "webp": 454126
+     "px": 4096,
+     "ktx2": 2602102,
+     "webp": 1283908
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 656399,
-     "webp": 305940
+     "px": 4096,
+     "ktx2": 1867611,
+     "webp": 1041884
     }
    }
   },
@@ -805,6 +823,14 @@
     "TANGENT"
    ],
    "lo_eyes": [
+    "JOINTS_0",
+    "WEIGHTS_0",
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0",
+    "TANGENT"
+   ],
+   "lo_fins": [
     "JOINTS_0",
     "WEIGHTS_0",
     "POSITION",
@@ -829,29 +855,34 @@
  },
  "lite": {
   "file": "quillion.lite.glb",
-  "build": "714e62869f",
-  "bytes": 1267464,
-  "triangles": 11876,
+  "build": "2206169e57",
+  "bytes": 1569408,
+  "triangles": 11872,
   "trianglesByMesh": {
-   "lo_body": 3998,
-   "lo_eyes": 1088,
-   "lo_props": 6789,
+   "lo_body": 5192,
+   "lo_eyes": 720,
+   "lo_fins": 485,
+   "lo_props": 5474,
    "__variant_champion-quillion": 1
   },
   "simplified": {
+   "lo_fins": {
+    "from": 13440,
+    "to": 485
+   },
    "lo_props": {
-    "from": 17612,
-    "to": 6789
+    "from": 25490,
+    "to": 5474
    },
    "lo_body": {
-    "from": 44000,
-    "to": 3998
+    "from": 110000,
+    "to": 5192
    }
   },
   "joints": 37,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 595794,
+  "textureBytes": 576138,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

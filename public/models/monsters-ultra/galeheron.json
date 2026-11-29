@@ -4,17 +4,17 @@
  "plan": "avian",
  "version": 2,
  "heightUnits": 255,
- "restHeight": 1.5489,
+ "restHeight": 1.5496,
  "bounds": {
   "min": [
-   -0.1925,
-   -0.3393,
-   0
+   -0.2516,
+   -0.371,
+   -0.0006
   ],
   "max": [
-   0.1925,
-   0.4357,
-   1.5489
+   0.2516,
+   0.3379,
+   1.5966
   ]
  },
  "bones": {
@@ -98,11 +98,12 @@
  "meshes": {
   "lo_body": "body",
   "lo_eyes": "eye",
-  "lo_props": "prop"
+  "lo_props": "prop",
+  "lo_feathers": "card"
  },
  "face": {
   "mode": "baked",
-  "note": "Baked face: white round the eyes and under them, the sky-blue cap above; glossy gold lenses with navy pupils; a navy liner over each eye with a flick behind it. Blinking squashes each lens onto its lash line and sinks it, showing a white lid with a navy lash line. The beak is two props: the lower mandible on the jaw opens it.",
+  "note": "Fitted to the pictures: the eyes are glossy lenses (lo_eyes) draped into the face, painted from the turnaround's front view; the white face, the blue cap and the dark lid lines are painted into the body atlas, as drawn. The beak is two props: the lower mandible on the jaw opens it. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -110,11 +111,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.06,
+   "closed": 0.04,
    "closedXYZ": [
-    0.9,
-    0.06,
-    0.1
+    0.72,
+    0.04,
+    0.2
    ]
   },
   "eyeColor": "#F2C14E"
@@ -140,7 +141,7 @@
   "eye": "#F2C14E"
  },
  "atlas": {
-  "strip": 0,
+  "strip": 0.125,
   "cells": 8,
   "lockCells": [
    0,
@@ -313,7 +314,7 @@
    "loop": true,
    "hold": false,
    "seconds": 1,
-   "rootSpeed": 0.596,
+   "rootSpeed": 0.5289,
    "markers": [
     {
      "name": "step",
@@ -335,7 +336,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 1.9737,
+   "rootSpeed": 1.7516,
    "markers": [
     {
      "name": "step",
@@ -394,7 +395,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.6095,
+   "rootSpeed": 0.5409,
    "markers": [
     {
      "name": "step",
@@ -416,7 +417,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.5147,
+   "rootSpeed": 0.4568,
    "markers": [
     {
      "name": "step",
@@ -438,7 +439,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.6667,
-   "rootSpeed": 2.709,
+   "rootSpeed": 2.4041,
    "markers": [
     {
      "name": "step",
@@ -586,7 +587,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.5418,
+   "rootSpeed": 0.4808,
    "markers": [
     {
      "name": "step",
@@ -608,7 +609,7 @@
    "loop": true,
    "hold": false,
    "seconds": 0.8,
-   "rootSpeed": 0.5418,
+   "rootSpeed": 0.4808,
    "markers": [
     {
      "name": "step",
@@ -749,12 +750,36 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.6786,
- "normal": {
-  "scale": 0.85
+ "restHeightWithProps": 1.5966,
+ "restHeightMesh": 1.5966,
+ "cards": {
+  "edgeFade": [
+   0,
+   0.002
+  ],
+  "alphaAdds": true
  },
- "litePropsTris": 7000,
- "build": "898aac6f85",
+ "normal": {
+  "scale": 0.9
+ },
+ "body": {
+  "sheen": 0.3
+ },
+ "litePropsTris": 4000,
+ "liteWebpQ": {
+  "base": 64,
+  "normal": 66,
+  "orm": 62
+ },
+ "liteDrop": [
+  "lo_feathers"
+ ],
+ "budgetOverride": {
+  "triangles": 340000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "c89e646c64",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -762,11 +787,11 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 514564,
+  "sourceTriangles": 814304,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_props": 0
+   "lo_props": 38
   }
  },
  "files": {
@@ -779,82 +804,83 @@
    "base": {
     "ktx2": "galeheron_base.ktx2",
     "webp": "galeheron_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "galeheron_normal.ktx2",
     "webp": "galeheron_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "galeheron_orm.ktx2",
     "webp": "galeheron_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "dawnwing-galeheron": {
    "base": {
     "ktx2": "galeheron_dawnwing_base.ktx2",
     "webp": "galeheron_dawnwing_base.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 84917,
+  "triangles": 189265,
   "trianglesByMesh": {
-   "lo_body": 34000,
-   "lo_eyes": 484,
-   "lo_props": 50432,
+   "lo_body": 110000,
+   "lo_eyes": 720,
+   "lo_feathers": 40712,
+   "lo_props": 37832,
    "__variant_dawnwing-galeheron": 1
   },
-  "vertices": 60284,
+  "vertices": 128808,
   "cards": 0,
   "cardLayers": 0,
   "joints": 46,
   "animations": 36,
-  "animationBytes": 439168,
+  "animationBytes": 446284,
   "download": {
-   "glb": 6847948,
-   "glbKtx2": 6847948,
-   "glbWebp": 3742860,
+   "glb": 14283976,
+   "glbKtx2": 14283976,
+   "glbWebp": 7842400,
    "ktx2": {
-    "body": 4234039,
-    "variants": 635281
+    "body": 8933113,
+    "variants": 1936480
    },
    "webp": {
-    "body": 1478618,
-    "variants": 285626
+    "body": 3772986,
+    "variants": 655074
    },
-   "totalKtx2": 6847948,
-   "totalWebp": 3742860
+   "totalKtx2": 14283976,
+   "totalWebp": 7842400
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 2689987,
-     "webp": 337548
+     "px": 4096,
+     "ktx2": 7123206,
+     "webp": 730924
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1086716,
-     "webp": 916522
+     "ktx2": 1044590,
+     "webp": 2686680
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 457336,
-     "webp": 224548
+     "px": 4096,
+     "ktx2": 765317,
+     "webp": 355382
     }
    },
    "dawnwing-galeheron": {
     "base": {
-     "px": 2048,
-     "ktx2": 635281,
-     "webp": 285626
+     "px": 4096,
+     "ktx2": 1936480,
+     "webp": 655074
     }
    }
   },
@@ -870,6 +896,16 @@
    "lo_eyes": [
     "JOINTS_0",
     "WEIGHTS_0",
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0",
+    "TANGENT"
+   ],
+   "lo_feathers": [
+    "JOINTS_0",
+    "WEIGHTS_0",
+    "COLOR_0",
+    "COLOR_1",
     "POSITION",
     "NORMAL",
     "TEXCOORD_0",
@@ -892,29 +928,29 @@
  },
  "lite": {
   "file": "galeheron.lite.glb",
-  "build": "825be7e41e",
-  "bytes": 1512300,
-  "triangles": 11857,
+  "build": "76b5b13fe8",
+  "bytes": 1381932,
+  "triangles": 11789,
   "trianglesByMesh": {
-   "lo_body": 4582,
-   "lo_eyes": 484,
-   "lo_props": 6790,
+   "lo_body": 6802,
+   "lo_eyes": 720,
+   "lo_props": 4266,
    "__variant_dawnwing-galeheron": 1
   },
   "simplified": {
    "lo_props": {
-    "from": 50432,
-    "to": 6790
+    "from": 37832,
+    "to": 4266
    },
    "lo_body": {
-    "from": 34000,
-    "to": 4582
+    "from": 110000,
+    "to": 6802
    }
   },
   "joints": 46,
   "animations": 36,
   "atlasPx": 1024,
-  "textureBytes": 480922,
+  "textureBytes": 339892,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

@@ -3,7 +3,7 @@ import { existsSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { DUEL_FALLBACK_OK, DUEL_REQUIRED_CLIPS, FLY_CLIPS, resolveClipName } from '../art3d/ultra/clips.ts'
-import { bodySheenOf, cardEdgeFadeOf, glowFor, glowOf, normalScaleOf, partKind, partVisible, softFinsOf, variantCardsOff, variantEyesDiffer, variantHasOwnOrm, variantOfPart } from '../art3d/ultra/parts.ts'
+import { bodySheenOf, cardAlphaAddsOf, cardEdgeFadeOf, glowFor, glowOf, normalScaleOf, partKind, partVisible, softFinsOf, variantCardsOff, variantEyesDiffer, variantHasOwnOrm, variantOfPart } from '../art3d/ultra/parts.ts'
 import { ART } from '../data/tuning.ts'
 import { BREED_IDS } from '../data/types.ts'
 import { SECRETS } from '../data/secrets.ts'
@@ -14,6 +14,9 @@ import { buildTagOf, GALLERY_IDS, galleryLook, isGalleryId, isUltraId, looksFrom
 /**
  * Art 2.1 Ultra registry (src/art/ultraLooks.ts): every breed listed has shipped, with what Battle 3D and the 3D Gallery
  * need, inside the budgets (ART_2_DETAIL §5.1): ≤ 100k triangles and ≤ 8 MB; the Lite copy ≤ 12k triangles, ≤ 1.5 MB.
+ * A look fitted to its pictures (tools/blender/monsters/fit/, Nov 21–22) carries its own Ultra budget in the sidecar's
+ * `budgetOverride` (tools/art/ultra.ts budgetOf; the owner: "stop using the phone as a limitation"), held to a hard
+ * ceiling so a typo can't wave anything through.
  */
 
 const PUBLIC = 'public'
@@ -29,6 +32,17 @@ interface Sidecar {
   clips?: Record<string, unknown>
   variants?: Record<string, { holder?: string; meshes?: string[]; orm?: unknown; glow?: unknown; cards?: boolean }>
   lite?: { file?: string; build?: string }
+  budgetOverride?: Record<string, unknown>
+}
+
+/** The ceiling no fitted look's own budget may pass: a flagship phone's share for one monster. */
+const FITTED_CEILING = { triangles: 400_000, bytes: 32 * MB }
+
+/** The Ultra budget a look is held to: ≤ 100k triangles and ≤ 8 MB, or its fitted `budgetOverride` (up to the ceiling). */
+function ultraBudget(side: Sidecar): { triangles: number; bytes: number } {
+  const o = side.budgetOverride ?? {}
+  const pick = (v: unknown, base: number, max: number): number => (typeof v === 'number' && Number.isFinite(v) && v > 0 ? Math.min(v, max) : base)
+  return { triangles: pick(o.triangles, 100_000, FITTED_CEILING.triangles), bytes: pick(o.downloadBytes, 8 * MB, FITTED_CEILING.bytes) }
 }
 
 interface GlbJson {
@@ -204,9 +218,10 @@ describe('the Ultra registry (Art 2.1)', () => {
         }
       })
 
-      it('fits the Ultra budget: ≤ 100k triangles, ≤ 8 MB', () => {
-        expect(triangles(glbJson(glbPath))).toBeLessThanOrEqual(100_000)
-        expect(statSync(glbPath).size).toBeLessThanOrEqual(8 * MB)
+      it('fits the Ultra budget: ≤ 100k triangles, ≤ 8 MB (or its fitted budgetOverride)', () => {
+        const budget = ultraBudget(JSON.parse(readFileSync(metaPath, 'utf8')) as Sidecar)
+        expect(triangles(glbJson(glbPath))).toBeLessThanOrEqual(budget.triangles)
+        expect(statSync(glbPath).size).toBeLessThanOrEqual(budget.bytes)
       })
 
       it('its Lite copy (where it has one) fits ≤ 12k triangles and ≤ 1.5 MB, with the same clips', () => {
@@ -421,6 +436,9 @@ describe('Ultra parts (tools/art/ultra.ts names)', () => {
     expect(normalScaleOf({ normal: { scale: '1' } })).toBeNull()
     expect(cardEdgeFadeOf({ cards: { edgeFade: [0.1, 0.4] } })).toEqual([0.1, 0.4])
     expect(cardEdgeFadeOf({})).toBeNull()
+    expect(cardAlphaAddsOf({ cards: { alphaAdds: true } })).toBe(true)
+    expect(cardAlphaAddsOf({ cards: { alphaAdds: 1 } })).toBe(false)
+    expect(cardAlphaAddsOf({})).toBe(false)
     expect(cardEdgeFadeOf({ cards: { edgeFade: [0.5, 0.2] } })).toBeNull()
     expect(cardEdgeFadeOf({ cards: { edgeFade: [-0.1, 0.4] } })).toBeNull()
     expect(cardEdgeFadeOf({ cards: { edgeFade: [0.1, 1.2] } })).toBeNull()
