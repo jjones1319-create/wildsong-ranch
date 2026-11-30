@@ -2,6 +2,16 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## The grown Paladove and the grown Hearthwing, refitted (v1.27.4, 2026-11-29)
+
+Two more monsters from the Unity rebuild's queue (`unity`'s checkpoint 17), brought to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.3 did for the others.
+
+**Done:**
+- **The grown Paladove**, its fourth pass: soft down all over instead of a smooth egg; a soft ruff under the head and a wispy cream crest; slightly bigger eyes with a lid line and small lashes; the folded wings end in a neat hem of rounded hanging feathers; no smudges on the armour.
+- **The grown Hearthwing**, its seventh round: thicker, rounder horns rooted in the skull; a lower, broader, matte crown with dark ridges; thick pointed neck spines that hook back; a clear row of orange chevron plates down the back.
+- Each model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Reefclaw and Nibblegrub are building).
 ## Galeheron, Reefclaw and Petalphant, refitted (v1.27.3, 2026-11-29)
 
 Three more monsters from the Unity rebuild's queue (`unity`'s checkpoint 16), brought to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 and v1.27.2 did for the others.
