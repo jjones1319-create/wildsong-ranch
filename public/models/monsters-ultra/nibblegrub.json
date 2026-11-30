@@ -4,17 +4,17 @@
  "plan": "insect",
  "version": 2,
  "heightUnits": 120,
- "restHeight": 0.8026,
+ "restHeight": 0.7988,
  "bounds": {
   "min": [
-   -0.2843,
-   -0.5052,
-   0.0013
+   -0.3144,
+   -0.5371,
+   -0.0011
   ],
   "max": [
-   0.2843,
-   0.5916,
-   0.8026
+   0.3144,
+   0.5962,
+   0.7988
   ]
  },
  "bones": {
@@ -60,7 +60,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "Baked face: big glossy lenses under a soft lid ring (a warm brown iris round a large dark pupil, a white crescent at the outer bottom, two catchlights, a dark upper lash), soft brown brows, a puffy \"w\" lip over a little open mouth (a pocket in the head: tongue and two little teeth) that the jaw chews open and shut, big shiny pink cheeks that move with the jaw. Blinking squashes each lens onto its lash line and sinks it under the flat shut lid painted beneath it.",
+  "note": "Fitted to the pictures: big glossy lenses (lo_eyes) draped into the face, painted from the front view (a warm brown iris, a large pupil, two catchlights, a thin white crescent); the soft brown brows, the little \"w\" smile and the cream chin are the pictures' paint in the body atlas, and the big shiny pink cheeks are round balls that move with the jaw's chew. No face sheet and no morphs: expressions in clips' `faces` are hints only. Blinking scales the blink bones: each lens squashes onto its lash line, showing the closed lid painted under it.",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -68,11 +68,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.05,
+   "closed": 0.04,
    "closedXYZ": [
-    0.75,
-    0.05,
-    0.1
+    0.74,
+    0.04,
+    0.2
    ]
   },
   "eyeColor": "#3B2F2F"
@@ -101,7 +101,7 @@
   "cheek": "#F29C8F"
  },
  "atlas": {
-  "strip": 0,
+  "strip": 0.125,
   "cells": 8,
   "lockCells": [
    0,
@@ -119,14 +119,14 @@
  "review": {
   "centre": [
    0,
-   0.03,
-   0.4
+   0,
+   0.38
   ],
   "size": 1.55,
   "head": {
    "target": [
     0,
-    -0.38,
+    -0.34,
     0.5
    ],
    "size": 0.72
@@ -648,14 +648,26 @@
    "faces": []
   }
  },
- "restHeightWithProps": 0.8026,
+ "restHeightWithProps": 0.7988,
+ "cards": {
+  "edgeFade": [
+   0.3,
+   0.72
+  ]
+ },
  "normal": {
-  "scale": 0.4
+  "scale": 1
  },
  "body": {
-  "sheen": 1
+  "sheen": 0.8
  },
- "build": "332d8d58ac",
+ "budgetOverride": {
+  "triangles": 400000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432,
+  "cards": 30000
+ },
+ "build": "68b26d58f3",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -663,7 +675,7 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1844940,
+  "sourceTriangles": 1388860,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0
@@ -679,91 +691,91 @@
    "base": {
     "ktx2": "nibblegrub_base.ktx2",
     "webp": "nibblegrub_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "nibblegrub_normal.ktx2",
     "webp": "nibblegrub_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "nibblegrub_orm.ktx2",
     "webp": "nibblegrub_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "syrup-nibblegrub": {
    "base": {
     "ktx2": "nibblegrub_syrup_base.ktx2",
     "webp": "nibblegrub_syrup_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "orm": {
     "ktx2": "nibblegrub_syrup_orm.ktx2",
     "webp": "nibblegrub_syrup_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 67177,
+  "triangles": 140721,
   "trianglesByMesh": {
-   "lo_body": 66000,
-   "lo_eyes": 1176,
+   "lo_body": 140000,
+   "lo_eyes": 720,
    "__variant_syrup-nibblegrub": 1
   },
-  "vertices": 38451,
+  "vertices": 79159,
   "cards": 0,
   "cardLayers": 0,
   "joints": 28,
   "animations": 32,
-  "animationBytes": 223460,
+  "animationBytes": 211040,
   "download": {
-   "glb": 3364660,
-   "glbKtx2": 3364660,
-   "glbWebp": 2148516,
+   "glb": 9475880,
+   "glbKtx2": 9475880,
+   "glbWebp": 5372032,
    "ktx2": {
-    "body": 1437053,
-    "variants": 729972
+    "body": 4428910,
+    "variants": 3070778
    },
    "webp": {
-    "body": 705656,
-    "variants": 245238
+    "body": 2347446,
+    "variants": 1048414
    },
-   "totalKtx2": 3364660,
-   "totalWebp": 2148516
+   "totalKtx2": 9475880,
+   "totalWebp": 5372032
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 409734,
-     "webp": 114990
+     "px": 4096,
+     "ktx2": 2290420,
+     "webp": 672934
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 753855,
-     "webp": 456320
+     "ktx2": 739524,
+     "webp": 951282
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 273464,
-     "webp": 134346
+     "px": 4096,
+     "ktx2": 1398966,
+     "webp": 723230
     }
    },
    "syrup-nibblegrub": {
     "base": {
-     "px": 2048,
-     "ktx2": 442087,
-     "webp": 134544
+     "px": 4096,
+     "ktx2": 2400360,
+     "webp": 799888
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 287885,
-     "webp": 110694
+     "px": 4096,
+     "ktx2": 670418,
+     "webp": 248526
     }
    }
   },
@@ -793,24 +805,24 @@
  },
  "lite": {
   "file": "nibblegrub.lite.glb",
-  "build": "a4abcf8923",
-  "bytes": 787188,
-  "triangles": 11675,
+  "build": "46d33d9191",
+  "bytes": 935648,
+  "triangles": 11661,
   "trianglesByMesh": {
-   "lo_body": 10498,
-   "lo_eyes": 1176,
+   "lo_body": 10940,
+   "lo_eyes": 720,
    "__variant_syrup-nibblegrub": 1
   },
   "simplified": {
    "lo_body": {
-    "from": 66000,
-    "to": 10498
+    "from": 140000,
+    "to": 10940
    }
   },
   "joints": 28,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 213038,
+  "textureBytes": 352372,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

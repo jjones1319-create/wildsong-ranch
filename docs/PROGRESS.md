@@ -2,6 +2,36 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Reefclaw, Nibblegrub, Gearhoot and Rammerjack, refitted (v1.27.5, 2026-11-30)
+
+Four more monsters from the Unity rebuild's queue (`unity`'s checkpoint 18) come to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.4 did for the others.
+
+**Done:**
+- **Reefclaw**, its fifth pass:
+  - legs with waisted, spiny segments and darker pointed tips;
+  - a coral claw of slim branches with pale knobbed tips that part from the side;
+  - a matte small pincer;
+  - orange-red eye stalks.
+- **Nibblegrub**, fitted to its pictures:
+  - four plump segments with creases and a cream belly;
+  - big round shiny pink cheeks;
+  - big glossy eyes that stay whole and round from every side;
+  - thicker antennae with round peach tips.
+- **Gearhoot**, its second pass:
+  - rounded scallop plates in richer brass with copper bands;
+  - wings folded against the body, ending in pointed feathers, with a short tail fan;
+  - one solid crescent ear tuft a side;
+  - clean riveted shoulder plates;
+  - a warmer face and a smaller hooked beak.
+- **Rammerjack**, its second pass:
+  - a soft matte coat;
+  - cupped ears with furry backs;
+  - the beard growing from the cheeks;
+  - a soft forelock between the horns;
+  - a fluffy upturned tail.
+- Each model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (the grown Paladove and Wishlume are building).
 ## The grown Paladove and the grown Hearthwing, refitted (v1.27.4, 2026-11-29)
 
 Two more monsters from the Unity rebuild's queue (`unity`'s checkpoint 17), brought to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.3 did for the others.
