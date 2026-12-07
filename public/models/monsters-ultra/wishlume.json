@@ -4,17 +4,17 @@
  "plan": "floater",
  "version": 2,
  "heightUnits": 135,
- "restHeight": 0.835,
+ "restHeight": 0.834,
  "bounds": {
   "min": [
-   -0.4359,
-   -0.2572,
-   0.3396
+   -0.3903,
+   -0.2514,
+   0.3426
   ],
   "max": [
-   0.4359,
-   0.2537,
-   0.835
+   0.3903,
+   0.2514,
+   0.834
   ]
  },
  "bones": {
@@ -57,7 +57,7 @@
  },
  "face": {
   "mode": "baked",
-  "note": "The face is painted on the paper like ink: the eyes are shallow glossy lenses (lo_eyes) with the brown iris, its amber lower half, the pupil and two catchlights baked into the body atlas; the ink outlines, the brows, the small smile, the blush and the closed lids' lash lines are baked into the body. No face sheet and no morphs: expressions in clips' `faces` are hints only; the mouth never opens. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto the painted lash line and sinks under the paper. The inner light is the glow map (ORM alpha, in the paper's own colour; Beacon's tinted #FFB85C): modest on the paper and the paddles, hot over the flame inside the opening; socket_core sits at the flame (the pulse strike's beam).",
+  "note": "Fitted to the pictures: big glossy lenses (lo_eyes) draped on the paper, painted from the details sheet's eye (a brown iris warming to amber below, a deep pupil, a big catchlight, a white crescent on the outer side); the thin brown brows, the soft pink blush and the small smile are the body atlas's paint. No face sheet and no morphs: expressions in clips' `faces` are hints only; the mouth never opens. Blinking scales the blink bones (play `blink` over any clip): each lens squashes onto its lash line. The inner light is the glow map (ORM alpha, untinted, steady): the paper by its own drawn light, the lit lip and the inside's dish fully; socket_core sits at the flame (the pulse strike's beam).",
   "eyeBones": [
    "eye.L",
    "eye.R"
@@ -65,11 +65,11 @@
   "blinkClip": "blink",
   "blinkScale": {
    "axis": "y",
-   "closed": 0.04,
+   "closed": 0.05,
    "closedXYZ": [
-    0.78,
-    0.04,
-    0.2
+    0.8,
+    0.05,
+    0.22
    ]
   },
   "eyeColor": "#3A2A2A"
@@ -87,7 +87,7 @@
    },
    "orm": true,
    "glow": {
-    "strength": 2.5,
+    "strength": 1.2,
     "tint": "#FFB85C",
     "twinkle": 0
    },
@@ -635,20 +635,25 @@
    "faces": []
   }
  },
- "restHeightWithProps": 0.9197,
+ "restHeightWithProps": 0.9296,
  "normal": {
-  "scale": 1
+  "scale": 0.6
  },
  "body": {
   "sheen": 0
  },
  "litePropsTris": 6000,
  "glow": {
-  "strength": 2,
+  "strength": 1,
   "tint": null,
   "twinkle": 0
  },
- "build": "50e2f17ab2",
+ "budgetOverride": {
+  "triangles": 400000,
+  "atlasPx": 4096,
+  "downloadBytes": 33554432
+ },
+ "build": "df4354e92d",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -656,7 +661,7 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 382132,
+  "sourceTriangles": 1067992,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
@@ -673,92 +678,92 @@
    "base": {
     "ktx2": "wishlume_base.ktx2",
     "webp": "wishlume_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "normal": {
     "ktx2": "wishlume_normal.ktx2",
     "webp": "wishlume_normal.webp",
-    "px": 2048,
+    "px": 4096,
     "ktx2Px": 1024
    },
    "orm": {
     "ktx2": "wishlume_orm.ktx2",
     "webp": "wishlume_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   },
   "beacon-wishlume": {
    "base": {
     "ktx2": "wishlume_beacon_base.ktx2",
     "webp": "wishlume_beacon_base.webp",
-    "px": 2048
+    "px": 4096
    },
    "orm": {
     "ktx2": "wishlume_beacon_orm.ktx2",
     "webp": "wishlume_beacon_orm.webp",
-    "px": 2048
+    "px": 4096
    }
   }
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 88866,
+  "triangles": 176356,
   "trianglesByMesh": {
-   "lo_body": 40000,
-   "lo_eyes": 1080,
-   "lo_props": 47785,
+   "lo_body": 100000,
+   "lo_eyes": 720,
+   "lo_props": 75635,
    "__variant_beacon-wishlume": 1
   },
-  "vertices": 54591,
+  "vertices": 102448,
   "cards": 0,
   "cardLayers": 0,
   "joints": 16,
   "animations": 32,
-  "animationBytes": 96272,
+  "animationBytes": 97644,
   "download": {
-   "glb": 5103120,
-   "glbKtx2": 5103120,
-   "glbWebp": 4108568,
+   "glb": 10308096,
+   "glbKtx2": 10308096,
+   "glbWebp": 7912324,
    "ktx2": {
-    "body": 2254528,
-    "variants": 1540076
+    "body": 4713911,
+    "variants": 3423041
    },
    "webp": {
-    "body": 1653558,
-    "variants": 1146520
+    "body": 3714806,
+    "variants": 2026394
    },
-   "totalKtx2": 5103120,
-   "totalWebp": 4108568
+   "totalKtx2": 10308096,
+   "totalWebp": 7912324
   },
   "textures": {
    "body": {
     "base": {
-     "px": 2048,
-     "ktx2": 680593,
-     "webp": 275538
+     "px": 4096,
+     "ktx2": 1990638,
+     "webp": 591812
     },
     "normal": {
-     "px": 2048,
+     "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 708743,
-     "webp": 480072
+     "ktx2": 680801,
+     "webp": 999078
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 865192,
-     "webp": 897948
+     "px": 4096,
+     "ktx2": 2042472,
+     "webp": 2123916
     }
    },
    "beacon-wishlume": {
     "base": {
-     "px": 2048,
-     "ktx2": 739987,
-     "webp": 386560
+     "px": 4096,
+     "ktx2": 1833718,
+     "webp": 600466
     },
     "orm": {
-     "px": 2048,
-     "ktx2": 800089,
-     "webp": 759960
+     "px": 4096,
+     "ktx2": 1589323,
+     "webp": 1425928
     }
    }
   },
@@ -796,29 +801,29 @@
  },
  "lite": {
   "file": "wishlume.lite.glb",
-  "build": "6d42eec523",
-  "bytes": 1266708,
-  "triangles": 11840,
+  "build": "2d0051def0",
+  "bytes": 1178128,
+  "triangles": 11820,
   "trianglesByMesh": {
-   "lo_body": 5146,
-   "lo_eyes": 1080,
-   "lo_props": 5613,
+   "lo_body": 5808,
+   "lo_eyes": 720,
+   "lo_props": 5291,
    "__variant_beacon-wishlume": 1
   },
   "simplified": {
    "lo_props": {
-    "from": 47785,
-    "to": 5613
+    "from": 75635,
+    "to": 5291
    },
    "lo_body": {
-    "from": 40000,
-    "to": 5146
+    "from": 100000,
+    "to": 5808
    }
   },
   "joints": 16,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 859760,
+  "textureBytes": 775560,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

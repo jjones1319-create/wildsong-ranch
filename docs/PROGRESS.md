@@ -2,6 +2,27 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## The grown Paladove and Wishlume, refitted (v1.27.6, 2026-12-07)
+
+Two more monsters from the Unity rebuild's queue (`unity`'s checkpoint 19) come to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.5 did for the others.
+
+**Done:**
+- **The grown Paladove**, its fifth pass:
+  - the folded wings are eleven shingled rows of soft, round-tipped feathers;
+  - the crest is a tuft of separate wispy plumes under the halo;
+  - a soft dip at the back of the neck;
+  - warmer cream plumage with shading between the layers.
+- **Wishlume**, fitted to its pictures:
+  - big glossy brown eyes with bright catchlights and no pale ring;
+  - soft brows, a pink blush and a small smile painted on the paper;
+  - a rounder lantern glowing warmly from inside;
+  - paper fins that grow out of its sides, with their red leaves;
+  - a tassel of fine separate threads;
+  - the Beacon variant's stripes match its picture.
+- Each model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (the young Paladove is building).
+
 ## Reefclaw, Nibblegrub, Gearhoot and Rammerjack, refitted (v1.27.5, 2026-11-30)
 
 Four more monsters from the Unity rebuild's queue (`unity`'s checkpoint 18) come to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.4 did for the others.
