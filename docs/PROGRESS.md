@@ -2,6 +2,20 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Nimbusheep, refitted (v1.27.8, 2026-12-12)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 21) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.7 did for the others.
+
+**Done:**
+- **Nimbusheep**, its second pass:
+  - the face sits in the wool instead of a hat: uneven puffs tumble over the brow and round the cheeks, with no bead necklace under the chin;
+  - a big, wide, low wool cap, as drawn;
+  - the body is round, soft cotton puffs, with a bumpy outline everywhere and no smooth shiny gaps between them;
+  - matte ears and a matte chin edge instead of glassy ones;
+  - Stormcrown rebuilt with the same wool (slate puffs with gold rims and its crown).
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Moatshell is building).
 ## The young Paladove, refitted (v1.27.7, 2026-12-11)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 20) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.6 did for the others.
