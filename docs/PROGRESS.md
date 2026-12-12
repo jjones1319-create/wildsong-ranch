@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## The young Paladove, refitted (v1.27.7, 2026-12-11)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 20) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.6 did for the others.
+
+**Done:**
+- **The young Paladove**, its second pass:
+  - the smooth egg is now a fluffy chick, with soft matte down and a fuzzy edge all round;
+  - a tuft of thin, wispy plumes, with the halo floating level above it;
+  - soft rows of cream wing feathers instead of grey slats;
+  - a fuller, rounder head from the side and from behind;
+  - the same big blue eyes, gold beak, smile and blush, with no grey on the cheek behind the eye.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Nimbusheep is building).
+
 ## The grown Paladove and Wishlume, refitted (v1.27.6, 2026-12-07)
 
 Two more monsters from the Unity rebuild's queue (`unity`'s checkpoint 19) come to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.5 did for the others.
