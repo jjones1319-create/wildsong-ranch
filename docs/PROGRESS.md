@@ -2,6 +2,20 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Moatshell, refitted (v1.27.9, 2026-12-12)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 22) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.8 did for the others.
+
+**Done:**
+- **Moatshell**, its second pass:
+  - a friendlier face: big, mostly dark-brown eyes with bright catchlights under soft lids, with no dark rim, white ring or brown smear;
+  - a shorter, gentler smile, and golden-tan skin instead of orange;
+  - a castle of rough, rounded sandstone blocks instead of even toy blocks, with moss and trailing vines; the stray rod round its top is gone;
+  - the slab ring all the way round and flatter beside the neck, and a short pointed tail from behind;
+  - Porcelain rebuilt from the new model.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Starhowl is building).
 ## Nimbusheep, refitted (v1.27.8, 2026-12-12)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 21) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.7 did for the others.
