@@ -2,6 +2,22 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Nibblegrub, refitted (v1.27.11, 2026-12-13)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 24) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.10 did for the others.
+
+**Done:**
+- **Nibblegrub**, its second pass:
+  - soft and fuzzy all over: a short matte fuzz breaks the outline everywhere, instead of a smooth plastic edge;
+  - soft matte blush cheeks instead of glossy pink balls;
+  - round fuzzy peach antenna balls instead of mushroom caps;
+  - clean soft brows, with no dark smudge on the crown;
+  - from behind, the back end narrows and the stripes read as rings, with no pale smears;
+  - the face, eyes, smile, segments, legs, moves and Syrup colours kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Plumdrake is building).
+
 ## Starhowl, refitted (v1.27.10, 2026-12-13)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 23) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.9 did for the others.
