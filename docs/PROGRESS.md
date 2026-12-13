@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Starhowl, refitted (v1.27.10, 2026-12-13)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 23) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.9 did for the others.
+
+**Done:**
+- **Starhowl**, its second pass:
+  - a friendlier face: round, wide-open sky-blue eyes with a crisp lash line and small catchlights, instead of heavy half-closed lids;
+  - a mane of real wavy locks instead of a moulded shell, soft and layered from behind instead of a helmet;
+  - a tail of layered tufts running navy, teal, then pink, with the star kept;
+  - fur breaking the outline at the chest, belly and legs, lavender lower legs, and paws with toes;
+  - thicker ears with rounded rims;
+  - no hood behind the ears, no teal lump on the crown, no scratch marks on the cheeks.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Nibblegrub is building).
 ## Moatshell, refitted (v1.27.9, 2026-12-12)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 22) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.8 did for the others.
