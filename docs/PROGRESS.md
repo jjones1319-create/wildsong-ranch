@@ -2,6 +2,23 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Lootlid, fitted to its pictures (v1.27.13, 2026-12-14)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 26) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.12 did for the others.
+
+**Done:**
+- **Lootlid**, its first fit to its pictures:
+  - a rounded, loaf-shaped chest with a domed lid and a tub-shaped bottom, instead of a square box;
+  - rough red-brown planks with cracks, knots and grain, instead of smooth light wood;
+  - big glossy eyes set into carved holes, with brows above them;
+  - stout log legs with gold cuffs;
+  - hammered gold bands and keyhole plate, with dents, nicks and bright edges;
+  - opened, a heap of big leaf-stamped gold coins and a thick glossy tongue drooping over the front;
+  - the moves, size and Gilded colours kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Nibblegrub is building).
+
 ## Plumdrake, refitted again (v1.27.12, 2026-12-13)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 25) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.11 did for the others.
