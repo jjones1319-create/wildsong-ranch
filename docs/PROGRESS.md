@@ -2,6 +2,23 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Plumdrake, refitted again (v1.27.12, 2026-12-13)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 25) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.11 did for the others.
+
+**Done:**
+- **Plumdrake**, its third pass:
+  - crisp scales painted and sculpted over the face, with a darker plum ridge and brow;
+  - the tall fan of cream spikes between the horns, as the pictures draw it;
+  - ridged horns, and five jaw spikes a side fanning back in graded sizes;
+  - a white mane of round locks framing the face, instead of a grey matted one;
+  - solid layered wing feathers instead of see-through strings;
+  - layered shoulder and arm plates, and clean paint with no blotches;
+  - the lean build, clawed hands, size, moves and Stormcloud colours kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Lootlid is building).
+
 ## Nibblegrub, refitted (v1.27.11, 2026-12-13)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 24) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.10 did for the others.
