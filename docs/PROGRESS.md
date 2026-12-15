@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Nibblegrub, refitted again (v1.27.14, 2026-12-14)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 27) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.13 did for the others.
+
+**Done:**
+- **Nibblegrub**, its third pass:
+  - the cheeks are a soft blush, deepest in the middle and fading into the yellow face, instead of pink balls stuck on;
+  - the fuzz is short, even plush all over, instead of pale specks and straw-like streaks, and the forehead has a soft velvet instead of a plastic shine;
+  - from behind, the head is big and round as drawn, with the cheeks peeking out; the pink band at the neck is gone and the rings are clean arcs;
+  - the tooth-like sliver under the smile is gone;
+  - the face, the eyes, the segments, the legs, size, moves and Syrup colours kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Plumdrake is building).
+
 ## Lootlid, fitted to its pictures (v1.27.13, 2026-12-14)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 26) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.12 did for the others.
