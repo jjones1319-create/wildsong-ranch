@@ -2,6 +2,23 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Bloatoad, fitted to its pictures (v1.27.16, 2026-12-15)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 29) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.15 did for the others.
+
+**Done:**
+- **Bloatoad**, fitted to its pictures for the first time:
+  - the body is the squat, round toad from the pictures from every side (it was too wide at the base);
+  - the face has heavy skin-fold lids over lemon-yellow eyes, a smile that curls up at the corners, two nostrils and a freckled snout;
+  - the skin is moss green, with sculpted warts, rosettes and dew drops instead of flat painted spots;
+  - the head is a dome with three wart bumps growing out of the top;
+  - the throat is a glossy peach sac over a folded belly, and the feet are peach webbed paddles;
+  - the Party colours have round pink, yellow and blue dots, like their picture;
+  - the size, moves and the tongue strike kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Starhowl is building).
+
 ## Plumdrake, refitted again (v1.27.15, 2026-12-15)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 28) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.14 did for the others.
