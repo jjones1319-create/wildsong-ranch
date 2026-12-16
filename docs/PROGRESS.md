@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Starhowl's fourth pass (v1.27.20, 2026-12-16)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 33) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.19 did for the others.
+
+**Done:**
+- **Starhowl**, its fourth pass:
+  - **The face:** a round, furry forehead with no shield plate, gentler eyes, and soft furry eyelids in a blink.
+  - **The colours:** the mane and tail run navy, then teal, then pink, as in the pictures, instead of looking washed out.
+  - **The chest:** the locks hang softly with pink tips instead of curling like claws.
+  - **The coat:** matte hips beside the tail, and no whitish blotches on the back of the mane.
+  - **Kept:** the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Plumdrake is building).
+
 ## Stripeneck's second pass (v1.27.19, 2026-12-16)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 32) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.18 did for the others.
