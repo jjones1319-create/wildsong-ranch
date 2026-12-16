@@ -7,8 +7,8 @@
  "restHeight": 1.2818,
  "bounds": {
   "min": [
-   -0.3084,
-   -0.7047,
+   -0.3083,
+   -0.704,
    0.0015
   ],
   "max": [
@@ -89,7 +89,8 @@
   "lo_eyes": "eye",
   "lo_fins": "fin",
   "lo_cards": "card",
-  "lo_props": "prop"
+  "lo_props": "prop",
+  "lo_wisps": "card"
  },
  "face": {
   "mode": "baked",
@@ -692,21 +693,25 @@
    "faces": []
   }
  },
- "restHeightWithProps": 1.2017,
+ "restHeightWithProps": 1.2055,
  "restHeightMesh": 1.1972,
  "cards": {
   "edgeFade": [
    0.35,
    0.75
-  ]
+  ],
+  "alphaAdds": true
  },
  "normal": {
   "scale": 1
  },
  "body": {
-  "sheen": 0.35
+  "sheen": 0.12
  },
  "litePropsTris": 2500,
+ "liteDrop": [
+  "lo_wisps"
+ ],
  "glow": {
   "strength": 1,
   "tint": null
@@ -717,21 +722,21 @@
   "downloadBytes": 33554432,
   "cards": 8000
  },
- "build": "ec69fa760f",
+ "build": "8ce3ae4020",
  "buildStats": {
   "cards": {
-   "total": 4318,
+   "total": 4520,
    "layers": [
-    4318
+    4520
    ]
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1889240,
+  "sourceTriangles": 1822738,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_fins": 1,
+   "lo_fins": 0,
    "lo_props": 0
   }
  },
@@ -751,7 +756,7 @@
     "ktx2": "starhowl_normal.ktx2",
     "webp": "starhowl_normal.webp",
     "px": 4096,
-    "ktx2Px": 1024
+    "ktx2Px": 2048
    },
    "orm": {
     "ktx2": "starhowl_orm.ktx2",
@@ -762,52 +767,53 @@
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 329172,
+  "triangles": 302695,
   "trianglesByMesh": {
-   "lo_body": 110000,
-   "lo_cards": 17272,
+   "lo_body": 100000,
+   "lo_cards": 18080,
    "lo_eyes": 720,
    "lo_fins": 13440,
-   "lo_props": 187740
+   "lo_props": 131127,
+   "lo_wisps": 39328
   },
-  "vertices": 224051,
-  "cards": 4318,
+  "vertices": 218749,
+  "cards": 4520,
   "cardLayers": 1,
   "joints": 38,
   "animations": 32,
   "animationBytes": 228520,
   "download": {
-   "glb": 11474836,
-   "glbKtx2": 11474836,
-   "glbWebp": 10276640,
+   "glb": 14331228,
+   "glbKtx2": 14331228,
+   "glbWebp": 11768840,
    "ktx2": {
-    "body": 6312098,
+    "body": 9183455,
     "variants": 0
    },
    "webp": {
-    "body": 5113926,
+    "body": 6621082,
     "variants": 0
    },
-   "totalKtx2": 11474836,
-   "totalWebp": 10276640
+   "totalKtx2": 14331228,
+   "totalWebp": 11768840
   },
   "textures": {
    "body": {
     "base": {
      "px": 4096,
-     "ktx2": 2811060,
-     "webp": 1213566
+     "ktx2": 2844664,
+     "webp": 1183066
     },
     "normal": {
      "px": 4096,
-     "ktx2Px": 1024,
-     "ktx2": 1013474,
-     "webp": 2250544
+     "ktx2Px": 2048,
+     "ktx2": 3731359,
+     "webp": 3802636
     },
     "orm": {
      "px": 4096,
-     "ktx2": 2487564,
-     "webp": 1649816
+     "ktx2": 2607432,
+     "webp": 1635380
     }
    }
   },
@@ -852,39 +858,48 @@
     "NORMAL",
     "TEXCOORD_0",
     "TANGENT"
+   ],
+   "lo_wisps": [
+    "JOINTS_0",
+    "WEIGHTS_0",
+    "COLOR_0",
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0",
+    "TANGENT"
    ]
   },
   "problems": []
  },
  "lite": {
   "file": "starhowl.lite.glb",
-  "build": "10bd31a359",
-  "bytes": 1225096,
-  "triangles": 11876,
+  "build": "955f4d9101",
+  "bytes": 1216776,
+  "triangles": 11855,
   "trianglesByMesh": {
-   "lo_body": 3984,
+   "lo_body": 4644,
    "lo_eyes": 720,
-   "lo_fins": 3259,
-   "lo_props": 3913
+   "lo_fins": 3258,
+   "lo_props": 3233
   },
   "simplified": {
    "lo_fins": {
     "from": 13440,
-    "to": 3259
+    "to": 3258
    },
    "lo_props": {
-    "from": 187740,
-    "to": 3913
+    "from": 131127,
+    "to": 3233
    },
    "lo_body": {
-    "from": 110000,
-    "to": 3984
+    "from": 100000,
+    "to": 4644
    }
   },
   "joints": 38,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 517568,
+  "textureBytes": 523886,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }

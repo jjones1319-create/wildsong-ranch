@@ -2,6 +2,23 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Starhowl's third pass (v1.27.17, 2026-12-16)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 30) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.16 did for the others.
+
+**Done:**
+- **Starhowl**, its third pass, with a gentler face (the owner's note was "seems creepy"):
+  - soft almond eyes under a lash line, instead of a wide stare;
+  - a matte coat, instead of a shiny one;
+  - a soft fringe of fur over the top of the head, so it no longer reads like the edge of a mask;
+  - soft lavender-grey cheek fur, with no dark bristles;
+  - about 370 wider, wavier mane locks with a soft sheen, and chest locks that all taper to points;
+  - a long layered tail plume running navy, teal, then pink, with the star at its tip;
+  - the size and moves kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Plumdrake is building).
+
 ## Bloatoad, fitted to its pictures (v1.27.16, 2026-12-15)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 29) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.15 did for the others.
