@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Stripeneck's second pass (v1.27.19, 2026-12-16)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 32) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.18 did for the others.
+
+**Done:**
+- **Stripeneck**, its second pass:
+  - a soft, furry, matte face instead of a shiny one, with plain ear rims;
+  - low, soft charcoal pom-poms on the horn tips and a soft forelock between them;
+  - no glittery white specks along its outline;
+  - a fuller, squarer mane from behind;
+  - the size, moves and Ezgi colours kept.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Starhowl is building).
+
 ## Plumdrake's fifth pass (v1.27.18, 2026-12-16)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 31) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.17 did for the others.
