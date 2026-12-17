@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Plumdrake's sixth pass (v1.27.21, 2026-12-16)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 34) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.20 did for the others.
+
+**Done:**
+- **Plumdrake**, its sixth pass:
+  - **The face:** broader, with a squarer snout, a purple chin and lower jaw (no pale band), a darker ridge stripe up the brow, and small purple frills behind the horns.
+  - **The horns:** many thin ridges instead of a few thick rings.
+  - **From behind:** the mane comes to a point between the shoulder blades, with a row of cream spikes down the spine, as drawn.
+  - **The colours:** the mane's now match the pictures.
+  - **Kept:** the size, the moves and the Stormcloud colours.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Coilfang is building).
+
 ## Starhowl's fourth pass (v1.27.20, 2026-12-16)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 33) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.19 did for the others.
