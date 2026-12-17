@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Gloomgrin's second pass (v1.27.23, 2026-12-17)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 36) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.22 did for the others.
+
+**Done:**
+- **Gloomgrin**, its second pass:
+  - **The face:** the dark band across the eyes is gone. The cheeks and muzzle are cracked stone like the rest, the heavy brows and the cheeky closed grin are back, and the two fangs are short, broad cream teeth.
+  - **The runes:** every rune is a crisp carved violet glyph with a soft glow, with no purple smears or lilac haze.
+  - **The stone:** chunky bevelled plates with dark cracks and tan flecks on the edges.
+  - **The tail:** thicker, with ring grooves; the diamond on its tip is a broad eight-sided slab, attached from every side.
+  - **Kept:** the size, the moves and the rooftop crouch.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Starhowl is building).
+
 ## Coilfang's second pass (v1.27.22, 2026-12-17)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 35) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.21 did for the others.

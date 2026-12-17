@@ -13,7 +13,7 @@
   ],
   "max": [
    0.4742,
-   0.4004,
+   0.4098,
    1.0838
   ]
  },
@@ -653,7 +653,7 @@
   "atlasPx": 4096,
   "downloadBytes": 31457280
  },
- "build": "fe5f47dc13",
+ "build": "606e06ec84",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -661,7 +661,7 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 1279196,
+  "sourceTriangles": 1290936,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
@@ -685,7 +685,7 @@
     "ktx2": "gloomgrin_normal.ktx2",
     "webp": "gloomgrin_normal.webp",
     "px": 4096,
-    "ktx2Px": 1024
+    "ktx2Px": 2048
    },
    "orm": {
     "ktx2": "gloomgrin_orm.ktx2",
@@ -703,44 +703,44 @@
    "lo_fins": 8848,
    "lo_props": 2456
   },
-  "vertices": 91323,
+  "vertices": 91220,
   "cards": 0,
   "cardLayers": 0,
   "joints": 41,
   "animations": 32,
-  "animationBytes": 287444,
+  "animationBytes": 287684,
   "download": {
-   "glb": 7558448,
-   "glbKtx2": 7558448,
-   "glbWebp": 5731772,
+   "glb": 8682428,
+   "glbKtx2": 8682428,
+   "glbWebp": 5103068,
    "ktx2": {
-    "body": 5217049,
+    "body": 6361382,
     "variants": 0
    },
    "webp": {
-    "body": 3390376,
+    "body": 2782038,
     "variants": 0
    },
-   "totalKtx2": 7558448,
-   "totalWebp": 5731772
+   "totalKtx2": 8682428,
+   "totalWebp": 5103068
   },
   "textures": {
    "body": {
     "base": {
      "px": 4096,
-     "ktx2": 2292038,
-     "webp": 720866
+     "ktx2": 2164686,
+     "webp": 737482
     },
     "normal": {
      "px": 4096,
-     "ktx2Px": 1024,
-     "ktx2": 1019072,
-     "webp": 1682628
+     "ktx2Px": 2048,
+     "ktx2": 3009105,
+     "webp": 1464512
     },
     "orm": {
      "px": 4096,
-     "ktx2": 1905939,
-     "webp": 986882
+     "ktx2": 1187591,
+     "webp": 580044
     }
    }
   },
@@ -782,8 +782,8 @@
  },
  "lite": {
   "file": "gloomgrin.lite.glb",
-  "build": "02cfef006d",
-  "bytes": 1113084,
+  "build": "85324bafe7",
+  "bytes": 1038160,
   "triangles": 11799,
   "trianglesByMesh": {
    "lo_body": 6478,
@@ -804,7 +804,7 @@
   "joints": 41,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 368252,
+  "textureBytes": 291808,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }
