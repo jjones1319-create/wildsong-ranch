@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Coilfang's second pass (v1.27.22, 2026-12-17)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 35) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.21 did for the others.
+
+**Done:**
+- **Coilfang**, its second pass:
+  - **The crest:** a fluffy golden plume of 192 soft feathers (it was 64 flat vanes). Feathers rise from the brow and cover the back of the head, with amber roots fading to golden tips.
+  - **The face:** repainted from the pictures: jade with a darker top, a mint snout, a cream jaw, one pair of nostrils and a thin smile. There's no dark ink round the eyes. The snout is broader and shorter, and the eyes look forward.
+  - **The belly:** soft cream bands with no grey lines.
+  - **The neck:** the back of the neck is clean jade, with the diamond pattern running up to the crest.
+  - **Kept:** the size, the moves and the Imperial colours.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Gloomgrin is building).
+
 ## Plumdrake's sixth pass (v1.27.21, 2026-12-16)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 34) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.20 did for the others.
