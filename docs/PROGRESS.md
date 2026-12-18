@@ -2,6 +2,20 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Starhowl's fifth pass (v1.27.24, 2026-12-18)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 37) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.23 did for the others.
+
+**Done:**
+- **Starhowl**, its fifth pass (for the owner's "seems creepy"):
+  - **The face:** soft almond eyes with the drawn dark lash line and a big shine, and faint brows. A fluffy lavender cheek ruff and navy fur along the back of the head, so the head no longer looks like smooth bare skin from the side.
+  - **The mane:** longer, wavier locks with soft round tips, teal high and pink low, with no dark collar showing through and no stray pink behind the head.
+  - **The tail:** from behind, a wider fan, pink in a teal ring with the star on top.
+  - **Kept:** the stars and constellation lines, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Gearhoot is building).
+
 ## Gloomgrin's second pass (v1.27.23, 2026-12-17)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 36) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.22 did for the others.
