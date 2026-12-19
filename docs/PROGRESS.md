@@ -2,6 +2,22 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Moatshell's fourth pass (v1.27.29, 2026-12-19)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 42) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.28 did for the others.
+
+**Done:**
+- **Moatshell**, its fourth pass:
+  - **The castle's outline:** its top now slopes as the side picture draws it, higher at the front and lower at the back, so from the side and behind it no longer reads as one tall flat-topped block.
+  - **The stones:** bigger, pillowy blocks in about seven rows with darker joints, instead of many rows of small bricks.
+  - **The rampart:** the slabs sit lower at the shoulders and bend down over the shell's rim, so from the front they no longer stick out like shelves.
+  - **Up close:** the moss grows as soft tufted cushions, the dark patch between the front legs is gone, and Porcelain's flowers each have a bold blue outline.
+  - **The flag** waves in an S.
+  - **Kept:** the third pass's face (the big brown eyes, the soft scales, the smile), the long neck, the legs and tail, the windows and the door, Porcelain's colours, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Zipwisp's second pass is building).
+
 ## Stripeneck's third pass (v1.27.28, 2026-12-19)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 41) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.27 did for the others.

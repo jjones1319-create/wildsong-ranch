@@ -653,7 +653,7 @@
   "atlasPx": 4096,
   "downloadBytes": 33554432
  },
- "build": "4f783cae8b",
+ "build": "49b7e95598",
  "buildStats": {
   "cards": {
    "total": 0,
@@ -661,11 +661,11 @@
   },
   "tuftLocks": 0,
   "lyingLocks": {},
-  "sourceTriangles": 3298226,
+  "sourceTriangles": 3823238,
   "uvOverlapTexels": {
    "lo_body": 0,
    "lo_eyes": 0,
-   "lo_props": 0
+   "lo_props": 3
   }
  },
  "files": {
@@ -707,63 +707,63 @@
  },
  "texturesNote": "The .glb embeds everything with film-ready materials (KHR_texture_basisu, KHR_materials_clearcoat/sheen/specular; cards alphaMode MASK; a hidden __variant_<id> mesh per variant whose map is its colour atlas; for a variant also use its colorAttribute (COLOR_1, COLOR_2, …; three: geometry attribute color_1, color_2, …) as the cards' and tuft's colour). The same textures ship as separate files: KTX2 is ETC1S everywhere (three's KTX2Loader, transcoder in public/basis/); WebP is the fallback. Colour maps are sRGB with alpha in the bottom strip (the fur-card tiles); normal (tangent space, glTF TANGENT exported) and ORM (R AO, G roughness, B clearcoat mask) are linear and shared by every variant. Every mesh uses TEXCOORD_0; flipY = false. `build` is the first 10 hex of the .glb's sha1 (append it as ?v=<build> to bust caches); `lite` is the Lite copy (WebP textures embedded, EXT_texture_webp; no cards or tuft).",
  "budget": {
-  "triangles": 162029,
+  "triangles": 165457,
   "trianglesByMesh": {
    "lo_body": 90000,
    "lo_eyes": 720,
-   "lo_props": 71308,
+   "lo_props": 74736,
    "__variant_porcelain-moatshell": 1
   },
-  "vertices": 114173,
+  "vertices": 119024,
   "cards": 0,
   "cardLayers": 0,
   "joints": 26,
   "animations": 32,
-  "animationBytes": 296228,
+  "animationBytes": 296168,
   "download": {
-   "glb": 11628952,
-   "glbKtx2": 11628952,
-   "glbWebp": 8660752,
+   "glb": 11209864,
+   "glbKtx2": 11209864,
+   "glbWebp": 8510920,
    "ktx2": {
-    "body": 4891284,
-    "variants": 3952844
+    "body": 4700213,
+    "variants": 3628582
    },
    "webp": {
-    "body": 3912262,
-    "variants": 1963696
+    "body": 3872692,
+    "variants": 1757186
    },
-   "totalKtx2": 11628952,
-   "totalWebp": 8660752
+   "totalKtx2": 11209864,
+   "totalWebp": 8510920
   },
   "textures": {
    "body": {
     "base": {
      "px": 4096,
-     "ktx2": 2188141,
-     "webp": 897428
+     "ktx2": 2100408,
+     "webp": 854330
     },
     "normal": {
      "px": 4096,
      "ktx2Px": 1024,
-     "ktx2": 1181025,
-     "webp": 2332628
+     "ktx2": 1176817,
+     "webp": 2380650
     },
     "orm": {
      "px": 4096,
-     "ktx2": 1522118,
-     "webp": 682206
+     "ktx2": 1422988,
+     "webp": 637712
     }
    },
    "porcelain-moatshell": {
     "base": {
      "px": 4096,
-     "ktx2": 2194974,
-     "webp": 925010
+     "ktx2": 2015193,
+     "webp": 792638
     },
     "orm": {
      "px": 4096,
-     "ktx2": 1757870,
-     "webp": 1038686
+     "ktx2": 1613389,
+     "webp": 964548
     }
    }
   },
@@ -801,29 +801,29 @@
  },
  "lite": {
   "file": "moatshell.lite.glb",
-  "build": "05f49b0337",
-  "bytes": 1540284,
-  "triangles": 11905,
+  "build": "3956c71f35",
+  "bytes": 1535048,
+  "triangles": 11937,
   "trianglesByMesh": {
-   "lo_body": 3006,
+   "lo_body": 1974,
    "lo_eyes": 720,
-   "lo_props": 8178,
+   "lo_props": 9242,
    "__variant_porcelain-moatshell": 1
   },
   "simplified": {
    "lo_props": {
-    "from": 71308,
-    "to": 8178
+    "from": 74736,
+    "to": 9242
    },
    "lo_body": {
     "from": 90000,
-    "to": 3006
+    "to": 1974
    }
   },
   "joints": 26,
   "animations": 32,
   "atlasPx": 1024,
-  "textureBytes": 677460,
+  "textureBytes": 646334,
   "note": "The same skeleton, sockets and clips as the Ultra .glb; WebP textures embedded (EXT_texture_webp); no fur cards and no tuft; the body, the membranes (and props over 2.4k triangles) simplified so the whole model is at most 12k triangles.",
   "problems": []
  }
