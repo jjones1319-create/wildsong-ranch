@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Zipwisp's second pass (v1.27.30, 2026-12-19)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 43) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.29 did for the others.
+
+**Done:**
+- **Zipwisp**, its second pass:
+  - **The face:** new eyes with a thick dark navy outline, a deep blue iris, a big dark pupil and two catchlights, instead of eyes in pale rings like goggles. The blink closes to one soft dark line, and the small smile shows.
+  - **The surface:** fine glowing strands swirling in toward the core instead of broad marbled veins, with soft see-through wisps at the edge.
+  - **The shape:** a round ball instead of an egg, with a taller curling flame on the crown.
+  - **The wings** have fuzzy glowing rims and some body when seen edge-on. **The sparks** are jagged golden bolts from every side and stay off the face. **The bolt tail** is wider, with white bristles.
+  - **Kept:** the cyan colours, the swirl to the white star behind, the Prism colours, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Gearhoot's fourth pass is building).
+
 ## Moatshell's fourth pass (v1.27.29, 2026-12-19)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 42) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.28 did for the others.
