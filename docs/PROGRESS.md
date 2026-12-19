@@ -2,6 +2,22 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Stripeneck's third pass (v1.27.28, 2026-12-19)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 41) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.27 did for the others.
+
+**Done:**
+- **Stripeneck**, its third pass:
+  - **The face:** a sweet smile from the side, curving up toward the cheek (it read as a pout), three thick curled lashes at each eye's corner, and a soft closed lid in the blink.
+  - **The legs:** slimmer and tapered, with knobby knees and hocks; each far leg stands a small step off the near one, as the side picture draws it, so both legs of a pair show from the side.
+  - **The body:** a slimmer chest, and a belly that tucks up toward the hind legs.
+  - **The tufts:** rounder, fluffier pom-poms, a soft rounded forelock, and a tail tuft with wavy strands.
+  - **Small fixes:** no notch at the ear's tip, and no lip where the mane meets the back.
+  - **Kept:** the plush coat, the patches and stripes, the mane, the big brown eyes and rosy cheeks, Ezgi's colours, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Moatshell's fourth pass is building).
+
 ## Gloomgrin's third pass (v1.27.27, 2026-12-19)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 40) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.26 did for the others.
