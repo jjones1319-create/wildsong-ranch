@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Gloomgrin's third pass (v1.27.27, 2026-12-19)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 40) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.26 did for the others.
+
+**Done:**
+- **Gloomgrin**, its third pass:
+  - **The horns:** stubby ram's curls that sweep up and back, thick at the root and sunk into the skull, with three carved rings (they were straight cones).
+  - **The wings:** fitted to the pictures, smaller and lower from the side, with long fingers and a scalloped trailing edge; spread, their inner skin is a plain violet-grey.
+  - **The feet and hands:** four stone toes on each foot with a claw on each (they were flat paddles), and stouter, spread hand claws.
+  - **The tail:** its curl follows the side picture.
+  - **Kept:** the face, the grin and fangs, the glowing runes, the stone, the ears, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Stripeneck is building).
+
 ## Moatshell's third pass (v1.27.26, 2026-12-19)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 39) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.25 did for the others.
