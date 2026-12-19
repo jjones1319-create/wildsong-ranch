@@ -2,6 +2,21 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Gearhoot's third pass (v1.27.25, 2026-12-18)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 38) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.24 did for the others.
+
+**Done:**
+- **Gearhoot**, its third pass:
+  - **The face:** polished cream-brass with a bronze rim, engraved scrolls and a heart-shaped lower edge. The brown eye sits in a soft socket under a thicker lid, and the beak is small and keeled (it was a smooth putty face with a carrot beak).
+  - **The plates:** pointed, overlapping feather plates with copper rivets and seven different engravings, instead of round coins. The brass is warmer, with bronze and copper, instead of flat butter-yellow.
+  - **The build:** a riveted gorget joins the head to the body, so it no longer looks like a ball on a ring, and the legs are sturdier, with knee bolts and big golden talons.
+  - **The wings and tail:** open wings (cast, win) are clean fans of broad brass feathers instead of rusty lumps, and the tail is four long brass feathers a side.
+  - **Kept:** the brown eye, the monocle, the key, the wing gears, the Silver variant, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Moatshell is building).
+
 ## Starhowl's fifth pass (v1.27.24, 2026-12-18)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 37) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.23 did for the others.
