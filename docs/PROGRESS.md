@@ -2,6 +2,22 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Moatshell's fifth pass (v1.27.32, 2026-12-20)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 46) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.31 did for the others.
+
+**Done:**
+- **Moatshell**, its fifth pass:
+  - **The eyes** are rounder and taller, with a lighter warm brown iris, two catchlights, a fuller lash line toward the outer corner and a soft brow fold that shows from the side too.
+  - **The head** is a shade nearer the drawn pale sand.
+  - **The blink** closes to one smooth lid in the skin's own colour with one clean curved line, with no lumps or stitch marks.
+  - **The moss** covers far more of the castle: clumps hanging over the rampart's rim and between the slabs, patches climbing the walls and the tower, and tufts in the crenels and on the window sills, with bigger purple flowers.
+  - **Porcelain** keeps its cobalt and china white; its moss flowers are white.
+  - **Kept:** the castle's shape and stones, the flag, the windows and door, the legs, the tail, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Zipwisp's third pass is building).
+
 ## Gearhoot's fourth pass (v1.27.31, 2026-12-19)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 44) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.30 did for the others.
