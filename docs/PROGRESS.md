@@ -2,6 +2,24 @@
 
 One entry per milestone: what was done, what comes next, and known issues. Newest first.
 
+## Gearhoot's fourth pass (v1.27.31, 2026-12-19)
+
+One more monster from the Unity rebuild's queue (`unity`'s checkpoint 44) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.30 did for the others.
+
+**Done:**
+- **Gearhoot**, its fourth pass:
+  - **The face:** the blink closes the brown eye to one soft curved lid line with no disc or ring round it, and the monocle shows the same line under its teal glass.
+  - **The monocle** is a solid copper ring with the glass bulging out, held to the head by a riveted clamp and a short brass barrel, so it reads attached from the side.
+  - **The ear tufts** are two riveted brass plates each, a horn behind a crescent, rooted in the head.
+  - **The head** flows into the body: its lower plates sweep back over the shoulders in two staggered rows.
+  - **The brass** has a shine: polished rims, satin middles and dull grooves.
+  - **The wind-up key** reads as a key from the side and from behind, on a copper collar with a brass gear.
+  - **The legs** have knee axles with copper caps and riveted thigh plates, and the far wing now opens with the near one in cast and win.
+  - **Kept:** the face, the feather plates, the colours, the Silver colours, the size and the moves.
+- The model is fetched by its new build tag, so a phone that cached the old one gets the new one.
+
+**Next:** more refitted looks come to the web at later checkpoints (Surgefang's second pass is building; it's an Adventure form, so it stays in the Unity game).
+
 ## Zipwisp's second pass (v1.27.30, 2026-12-19)
 
 One more monster from the Unity rebuild's queue (`unity`'s checkpoint 43) comes to the web game's Lab › 3D Gallery, Battle 3D and the ranch's live portraits, as v1.27.1 to v1.27.29 did for the others.
